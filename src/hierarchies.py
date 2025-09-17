@@ -1,5 +1,5 @@
 from pathlib import Path
-from typing import List
+from typing import List, Any
 import pandas as pd
 
 
@@ -7,7 +7,9 @@ class Hierarchies:
     """
     [i]にi番目の準識別子のHierarchyを格納
     generatorで各Hierarchyにアクセスできる
+    .apply_mapping(df)でdfの当該列をintにmapping
     """
+
     def __init__(self, hierarchy_csv_paths: List[Path]):
         """
         init Hierarchies from list of csv paths
@@ -19,22 +21,39 @@ class Hierarchies:
                 Puerto-Rico;North America;*
                 ...
         """
-        self.hierarchies = {}
+        self.hierarchies = {}  # {label: Hierarchy}
         # read csv files for each path
         for path in hierarchy_csv_paths:
-            label = path.stem
-            self.hierarchies[label] = Hierarchy(path)
-    
+            label = path.stem.split('_')[-1]  # adult_hierarchy_marital-status.csv -> marital-status
+            self.hierarchies[label] = Hierarchy(path, label)
+
     def __getitem__(self, key: int) -> "Hierarchy":
         return list(self.hierarchies.values())[key]
-    
+
+    # def __getitem__(self, label: str) -> "Hierarchy":
+    #     return self.hierarchies[label]
+
     def __iter__(self):
         for hierarchy in self.hierarchies.values():
             yield hierarchy
-    
+
     def __len__(self):
         return len(self.hierarchies)
 
+    def apply_mapping(self, df: pd.DataFrame) -> pd.DataFrame:
+        """
+        各hierarchyのint_mappingをdf全体に適用する
+        hierarchyに定義されていない列はそのまま
+
+        param: df: 変換前のdataframe
+        return: int_mapping適用後のdf
+        """
+        for hierarchy in self:
+            print(hierarchy.label)
+
+            # FIXME: ここの変換を実装 -> adultで動くかどうかテスト
+
+        return df
 
 
 class Hierarchy:
@@ -45,7 +64,7 @@ class Hierarchy:
     __getitem__(level)で変換テーブルにアクセス可能
     """
 
-    def __init__(self, hierarchy_csv_path: Path) -> None:
+    def __init__(self, hierarchy_csv_path: Path, label: str) -> None:
         """
         init Hierarchy from csv path
         param hierarchy_csv_path: path to hierarchy csv file
@@ -56,18 +75,22 @@ class Hierarchy:
                 Puerto-Rico;North America;*
                 ...
         """
+        self.label = label
         self.hierarchy_df = pd.read_csv(hierarchy_csv_path, sep=";", header=None)
-        self.hierarchy_df_int = self._dataframe_to_int(self.hierarchy_df)
+        self.hierarchy_df_int, self.int_mapping = self._dataframe_to_int(
+            self.hierarchy_df
+        )
         self.max_generalization_level = self.hierarchy_df.shape[1] - 1
         self.distinct_counts = [
-            self.hierarchy_df[i].nunique() for i in range(self.max_generalization_level + 1)
+            self.hierarchy_df[i].nunique()
+            for i in range(self.max_generalization_level + 1)
         ]
-    
-    def _dataframe_to_int(self, df: pd.DataFrame) -> pd.DataFrame:
+
+    def _dataframe_to_int(self, df: pd.DataFrame) -> tuple[pd.DataFrame, Any]:
         """
         convert dataframe values to globally unique integers
         param df: input dataframe
-        return: dataframe with integer values like: 
+        return: dataframe with integer values like:
                0  1  2
             0  0  7  9
             1  1  8  9
@@ -78,11 +101,13 @@ class Hierarchy:
             6  6  7  9
         """
         df_int = df.copy()
-        stacked = df_int.T.stack() #列方向に連続になるように変換
-        codes, uniques = pd.factorize(stacked) # 一意なintにマッピング
+        stacked = df_int.T.stack()  # 列方向に連続になるように変換
+        codes, uniques = pd.factorize(stacked)  # 一意なintにマッピング
         df_int = pd.Series(codes, index=stacked.index).unstack().T
 
-        return df_int
+        int_mapping = dict(zip(df.iloc[:, 0], df_int.iloc[:, 0])) # {value_in_df: mapped_int}
+
+        return df_int, int_mapping
 
     def get_distinct_labels(self, level: int) -> int:
         """

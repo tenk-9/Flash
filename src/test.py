@@ -73,6 +73,8 @@ hierarchies = Hierarchies(
     ]
 )
 
+hierarchies.apply_mapping(None)
+
 # print("Generalization hierarchies read successfully.")
 
 
