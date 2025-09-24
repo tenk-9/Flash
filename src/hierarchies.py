@@ -24,7 +24,9 @@ class Hierarchies:
         self.hierarchies = {}  # {label: Hierarchy}
         # read csv files for each path
         for path in hierarchy_csv_paths:
-            label = path.stem.split('_')[-1]  # adult_hierarchy_marital-status.csv -> marital-status
+            label = path.stem.split("_")[
+                -1
+            ]  # adult_hierarchy_marital-status.csv -> marital-status
             self.hierarchies[label] = Hierarchy(path, label)
 
     def __getitem__(self, key: int) -> "Hierarchy":
@@ -80,6 +82,7 @@ class Hierarchy:
         self.hierarchy_df_int, self.int_mapping = self._dataframe_to_int(
             self.hierarchy_df
         )
+        self.hierarchy_dict = self._build_dict_hierarchy(self.hierarchy_df)
         self.max_generalization_level = self.hierarchy_df.shape[1] - 1
         self.distinct_counts = [
             self.hierarchy_df[i].nunique()
@@ -105,9 +108,30 @@ class Hierarchy:
         codes, uniques = pd.factorize(stacked)  # 一意なintにマッピング
         df_int = pd.Series(codes, index=stacked.index).unstack().T
 
-        int_mapping = dict(zip(df.iloc[:, 0], df_int.iloc[:, 0])) # {value_in_df: mapped_int}
+        int_mapping = dict(
+            zip(df.iloc[:, 0], df_int.iloc[:, 0])
+        )  # {value_in_df: mapped_int}
 
         return df_int, int_mapping
+
+    def _build_dict_hierarchy(self, df: pd.DataFrame) -> pd.DataFrame:
+        """
+        読み込んだcsvから、辞書形式のhierarchyを構築する
+
+        """
+        hierarchy_df = pd.DataFrame(
+            columns=["child", "child_level", "parent", "parent_level"]
+        )
+        for child_col in range(df.shape[1] - 1):
+            for parent_col in range(child_col + 1, df.shape[1]):
+                csvf = df.iloc[:, [child_col, parent_col]]
+                csvf = csvf.drop_duplicates()
+                append_df = pd.DataFrame(csvf.values, columns=["child", "parent"])
+                append_df["child_level"] = child_col
+                append_df["parent_level"] = parent_col
+                hierarchy_df = pd.concat([hierarchy_df, append_df], ignore_index=True)
+
+        return hierarchy_df
 
     def get_distinct_labels(self, level: int) -> int:
         """

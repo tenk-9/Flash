@@ -2,6 +2,8 @@ from typing import List
 import queue
 from node import Node
 from lattice import Lattice
+import df_operations
+import pandas as pd
 
 
 class Flash:
@@ -9,11 +11,13 @@ class Flash:
 
     def __init__(self, lattice: Lattice):
         self.lattice = lattice
-        self.k = 5 # TODO: ここをちゃんと引数でとる
+        self.k = 5  # TODO: ここをちゃんと引数でとる
 
     def run(self):
-        heap = queue.PriorityQueue() # FIXME: 深いNodeと浅いNodeのどっちが優先される？
-        heap_optims = queue.PriorityQueue() # FIXME: 深いNodeと浅いNodeのどっちが優先される？
+        heap = queue.PriorityQueue()  # FIXME: 深いNodeと浅いNodeのどっちが優先される？
+        heap_optims = (
+            queue.PriorityQueue()
+        )  # FIXME: 深いNodeと浅いNodeのどっちが優先される？
 
         # bottom-upな幅探索
         for bottom_level in range(self.lattice.max_height + 1):
@@ -69,23 +73,33 @@ class Flash:
         k匿名を満たすNodeは最良ノードの候補としてheap_optimsにメモしておく
         """
         low, high = 0, len(path) - 1
-        optim: Node = path[0] # init.
+        optim: Node = path[0]  # init.
 
         while low <= high:
             mid = (low + high) // 2
             node = path[mid]
 
-            generalized_df = df_operations.generalize(df, node.generalization_tuple)
-            if df_operations.is_k_anonymus(generalized_df, k):
-                # k匿名なら、タグ付けして最良候補としてメモ
-                node.tag()
-                optim = node
-                high = mid - 1
-            else:
-                # k匿名でないなら、探索候補のheapにメモ
-                heap.put(node)
-                low = mid + 1
-        
+            # generalized_df = df_operations.generalize(df, node.generalization_tuple)
+            # if df_operations.is_k_anonymus(generalized_df, k):
+            #     # k匿名なら、タグ付けして最良候補としてメモ
+            #     node.tag()
+            #     optim = node
+            #     high = mid - 1
+            # else:
+            #     # k匿名でないなら、探索候補のheapにメモ
+            #     heap.put(node)
+            #     low = mid + 1
+
         # 当該path内の最良ノードをグローバルなoptimum_heapに追加
         heap_optims.put(optim)
-    
+
+    def _generalize(
+        self, raw_df: pd.DataFrame, generalization_tuple: tuple
+    ) -> pd.DataFrame:
+        """
+        tupleからgeneralizationのdictを構築して、generalizeする
+        """
+        hierarchies = self.lattice.hierarchies
+        # TODO: ここを書く
+        ## intにマッピングするのは、とりあえずおいておいて、今までのdf_operationでうまくいくように
+        ## tupleから、今まで使っていたhierarchyの辞書を構築できるように
