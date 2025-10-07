@@ -5,9 +5,17 @@ import pandas as pd
 
 class Hierarchies:
     """
-    [i]にi番目の準識別子のHierarchyを格納
-    generatorで各Hierarchyにアクセスできる
-    .apply_mapping(df)でdfの当該列をintにmapping
+    各準識別子の一般化階層の定義を扱うクラス
+    インスタンス化:
+        Hierarchies(list_of_csv_paths): 引数に各準識別子の一般化階層が定義されたcsvのパスを渡す
+        memo: indexを用いた準識別子やHierarchy（一般化階層の定義クラス）へのアクセスでは、csvのpathの順番に依存する
+    メンバ変数:
+        self.hierarchies: 準識別子名をkey, Hierarchyをvalueとする辞書
+        self.col_names:   準識別子名のリスト i.e. list(self.hierarchies.keys())
+    アクセス:
+        Hierarchies[int]: int番目の準識別子のHierarchyを取得
+        __iter__:         for文等でiterativeなアクセスをすると、各準識別子のHierarchyを順番に返す
+        __len__:          準識別子の個数を返す
     """
 
     def __init__(self, hierarchy_csv_paths: List[Path]):
