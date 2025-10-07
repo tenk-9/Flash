@@ -234,4 +234,8 @@ class Node:
 
         return f"Node({gen_str}, {height_str}, {criterion_str}) {flag_str}"
     
-    __repr__ = __str__
+    def __repr__(self):
+        """
+        Node infomation in repr
+        """
+        return f"Node{self.generalization_tuple}"
