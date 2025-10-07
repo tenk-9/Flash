@@ -2,6 +2,7 @@ from typing import List
 import queue
 from node import Node
 from lattice import Lattice
+from hierarchies import Hierarchies
 import df_operations
 import pandas as pd
 
@@ -9,9 +10,10 @@ import pandas as pd
 class Flash:
     # メンバ関数たちは純粋関数ではないが、論文の疑似コードと対応をとるためなので、許してください…
 
-    def __init__(self, lattice: Lattice):
+    def __init__(self, lattice: Lattice, raw_data: pd.DataFrame, k: int):
         self.lattice = lattice
-        self.k = 5  # TODO: ここをちゃんと引数でとる
+        self.raw_data_df = raw_data
+        self.k = k
 
     def run(self):
         heap = queue.PriorityQueue()  # FIXME: 深いNodeと浅いNodeのどっちが優先される？
@@ -21,8 +23,14 @@ class Flash:
 
         # bottom-upな幅探索
         for bottom_level in range(self.lattice.max_height + 1):
+            print(
+                f"===============level: {bottom_level}, {len(self.lattice.get_nodes_at_height(bottom_level))}"
+            )
             for node in self.lattice.get_nodes_at_height(bottom_level):
                 if not node.tagged:
+
+                    print(f"path from {node}")
+
                     # 深さ優先にpathを探索
                     path = self.find_path(node)
                     # pathについて二分探でk-匿名性を確認、満たさないnodeはheapに入る
@@ -31,13 +39,17 @@ class Flash:
                     # heapに入ったnode(k-匿名性を満たさない)について、その一段上のnodeを始点とする縦のpathを探索
                     while not heap.empty():
                         node = heap.get()
-                        if not node.tagged:
-                            child_idx = node.getchildrenidx(self.lattice.hierarchies)
-                            child_nodes = [self.lattice[idx] for idx in child_idx]
-                            for child in child_nodes:
-                                if not child.tagged:
-                                    path = self.find_path(child)
-                                    self.check_path(path, heap, heap_optims)
+                        child_idx = node.get_upper_neighbor_index(
+                            self.lattice.hierarchies
+                        )
+                        child_nodes = [self.lattice[idx] for idx in child_idx]
+                        for child in child_nodes:
+                            if not child.tagged:
+                                path = self.find_path(child)
+                                self.check_path(path, heap, heap_optims)
+
+        print(heap_optims.queue)
+        print(heap_optims.get())
 
     def find_path(self, start_node: Node) -> List[Node]:
         """
@@ -50,15 +62,26 @@ class Flash:
         """
         path = []
         node = start_node
+        path.append(node)
 
+        # nodeがtop-nodeになったらbreak
         while node != self.lattice.top:
-            path.append(node)
-            child_idx = node.getchildrenidx(self.lattice.hierarchies)
+            # 子ノードを探索していく
+            old_node = node
+            child_idx = old_node.get_upper_neighbor_index(self.lattice.hierarchies)
             child_nodes = [self.lattice[idx] for idx in child_idx]
             for child in child_nodes:
+                # 未探索の周辺nodeを探索する
+                # i.e. find_path()でpathに採用されなかった（評価関数の値が最小でなかった）周辺nodeを確認する
                 if not child.tagged:
-                    node = child
+                    path.append(child)
                     break
+
+            # nodeが更新されない（周辺nodeがすべてtagged, pathが伸びなかった）時はbreak
+            if path[-1] == node:
+                break
+            else:
+                node = child
 
         return path
 
@@ -73,33 +96,127 @@ class Flash:
         k匿名を満たすNodeは最良ノードの候補としてheap_optimsにメモしておく
         """
         low, high = 0, len(path) - 1
-        optim: Node = path[0]  # init.
+        optim: Node = None  # init.
+        tar_col_names = self.lattice.hierarchies.col_names
 
+        # 二分探
         while low <= high:
             mid = (low + high) // 2
             node = path[mid]
+            print(f"k-ano check @ {node}")
+            node.tag()
 
-            # generalized_df = df_operations.generalize(df, node.generalization_tuple)
-            # if df_operations.is_k_anonymus(generalized_df, k):
-            #     # k匿名なら、タグ付けして最良候補としてメモ
-            #     node.tag()
-            #     optim = node
-            #     high = mid - 1
-            # else:
-            #     # k匿名でないなら、探索候補のheapにメモ
-            #     heap.put(node)
-            #     low = mid + 1
+            # tupleで定義された一般化変換を実施
+            generalized_df = self._generalize(
+                self.raw_data_df, self.lattice.hierarchies, node.generalization_tuple
+            )
+
+            # 一般化変換後のdfについて、k匿名性を確認
+            # print("check k_ano")
+            k_ano = df_operations.is_k_anonymous(generalized_df, tar_col_names, self.k)
+            if k_ano:
+                # k匿名なら、最良候補としてメモ
+                optim = node
+                node.check_as_k_ano()
+
+                # 上側のnodeについて、k_ano=Trueとして予測タグ付けする
+                print("tagging_upper")
+                self._tagging_upper_nodes(node)
+
+                high = mid - 1
+
+            else:
+                # k匿名でないなら、深さ探索のroot候補としてheapにメモ
+                heap.put(node)
+
+                # 下側のnodeについて、k_ano=Falseとして予測タグ付けする
+                print("tagging_lower")
+                self._tagging_lower_nodes(node)
+
+                low = mid + 1
 
         # 当該path内の最良ノードをグローバルなoptimum_heapに追加
-        heap_optims.put(optim)
+        if optim is not None:
+            heap_optims.put(optim)
 
     def _generalize(
-        self, raw_df: pd.DataFrame, generalization_tuple: tuple
+        self,
+        raw_df: pd.DataFrame,
+        hierarchies: Hierarchies,
+        generalization_tuple: tuple,
     ) -> pd.DataFrame:
         """
         tupleからgeneralizationのdictを構築して、generalizeする
         """
-        hierarchies = self.lattice.hierarchies
-        # TODO: ここを書く
-        ## intにマッピングするのは、とりあえずおいておいて、今までのdf_operationでうまくいくように
-        ## tupleから、今まで使っていたhierarchyの辞書を構築できるように
+
+        generalization_mappings = []
+        # 各準識別子について、一般化レベルに応じた変換辞書を持ってくる
+        for idx, generalization_level in enumerate(generalization_tuple):
+            # 準識別子名と変換辞書を取得
+            col_name, hierarchy = list(hierarchies.hierarchies.items())[idx]
+            value_mapping = hierarchy.hierarchy_dict
+            # 準識別子名の列を追加（）
+            value_mapping["column"] = col_name
+
+            generalization_mappings.append(
+                value_mapping[value_mapping["parent_level"] == generalization_level]
+            )
+        generalization_mappings = pd.concat(generalization_mappings, ignore_index=True)
+
+        # 得られたdfをもとに変換を実施
+        generalized_df = df_operations.generalize(raw_df, generalization_mappings)
+
+        return generalized_df
+
+    def _tagging_upper_nodes(self, start_node: Node) -> set[Node]:
+        """
+        start_nodeから到達できる上位のNodeについて、untaggedなものを探索し、k匿名性を満たすnodeとして予測taggingする
+        param: start_node: 探索開始Node
+        return: 新規にタグづけされたNodeのset
+        """
+        found_nodes = set()
+        upper_neighbors_idx = start_node.get_upper_neighbor_index(
+            self.lattice.hierarchies
+        )
+        upper_neighbors = [self.lattice[idx] for idx in upper_neighbors_idx]
+
+        for upper_neighbor in upper_neighbors:
+            if upper_neighbor.tagged:
+                # タグ付けされていた場合は、それより奥を探索する必要はない
+                pass
+            else:
+                # 下側の隣接nodeをメモ
+                found_nodes.add(upper_neighbor)
+                upper_neighbor.tag()
+                upper_neighbor.check_as_k_ano()
+
+                # 隣接nodeからの枝をdfs
+                found_nodes.update(self._tagging_upper_nodes(upper_neighbor))
+
+        return found_nodes
+
+    def _tagging_lower_nodes(self, start_node: Node) -> set[Node]:
+        """
+        start_nodeから到達できる下方向のNodeについて、untaggedなものを探索し、k匿名性を満たさないnodeとして予測taggingする
+        param: start_node: 探索開始Node
+        return: 新規にタグづけされたNodeのset
+        """
+        found_nodes = set()
+        lower_neighbors_idx = start_node.get_lower_neighbor_index(
+            self.lattice.hierarchies
+        )
+        lower_neighbors = [self.lattice[idx] for idx in lower_neighbors_idx]
+
+        for lower_neighbor in lower_neighbors:
+            if lower_neighbor.tagged:
+                # タグ付けされていた場合は、それより奥を探索する必要はない
+                pass
+            else:
+                # 下側の隣接nodeをメモ
+                found_nodes.add(lower_neighbor)
+                lower_neighbor.tag()
+
+                # 隣接nodeからの枝をdfs
+                found_nodes.update(self._tagging_lower_nodes(lower_neighbor))
+
+        return found_nodes

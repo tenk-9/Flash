@@ -111,6 +111,7 @@ class Node:
         self.generalization_tuple: tuple = generalization_tuple
         self.height: int = sum(generalization_tuple)
         self.tagged: bool = False
+        self.k_ano: bool = False
         self.criterion: tuple = (
             None,
             None,
@@ -141,24 +142,49 @@ class Node:
         )
         self.criterion = (c1, c2, c3)
 
-    def getchildrenidx(self, hierarchies: Hierarchies) -> List[tuple]:
+    def get_upper_neighbor_index(self, hierarchies: Hierarchies) -> List[tuple]:
         """
-        このノードの子ノードのgeneralizationタプルをリストで返す
-        return: list of child nodes' generalization tuples
+        このノードの上側nodeのgeneralizationタプルをリストで返す
+        return: list of upper-child nodes' generalization tuples
         """
         children = []
         for i in range(len(self.generalization_tuple)):
             child = list(self.generalization_tuple)
             child[i] += 1
-            if all(child[j] <= hierarchies[j].max_generalization_level for j in range(len(self.generalization_tuple))):
+            if all(
+                child[j] <= hierarchies[j].max_generalization_level
+                for j in range(len(self.generalization_tuple))
+            ):
+                children.append(tuple(child))
+        return children
+    
+    def get_lower_neighbor_index(self, hierarchies: Hierarchies) -> List[tuple]:
+        """
+        このノードの下側nodeのgeneralizationタプルをリストで返す
+        return: list of lower-child nodes' generalization tuples
+        """
+        children = []
+        for i in range(len(self.generalization_tuple)):
+            child = list(self.generalization_tuple)
+            child[i] -= 1
+            if all(
+                child[j] >= 0 and child[j] <= hierarchies[j].max_generalization_level
+                for j in range(len(self.generalization_tuple))
+            ):
                 children.append(tuple(child))
         return children
 
     def tag(self) -> None:
         """
-        k匿名性を満たすNodeとしてマークする
+        確認済みNodeとしてマークする
         """
         self.tagged = True
+
+    def check_as_k_ano(self) -> None:
+        """
+        k匿名なNodeとしてマークする
+        """
+        self.k_ano = True
 
     def __le__(self, other):
         """大小比較の定義、criterionで比較"""
@@ -183,7 +209,29 @@ class Node:
         # same as above
         iff = self.criterion <= other.criterion
         return iff
-    
+
     def __lt__(self, other):
         """PriorityQueueでの比較用, criterionで比較"""
         return self.criterion < other.criterion
+    
+    def __str__(self):
+        """
+        Node の情報を文字列で返す
+        """
+        gen_str = f"generalization={self.generalization_tuple}"
+        height_str = f"height={self.height}"
+        criterion_str = (
+            f"criterion=({', '.join(f'{c:.4f}' if isinstance(c, float) else str(c) for c in self.criterion)})"
+            if any(c is not None for c in self.criterion)
+            else "criterion=None"
+        )
+        flags = []
+        if self.tagged:
+            flags.append("tagged")
+        if self.k_ano:
+            flags.append("k-anonymous")
+        flag_str = f"[{', '.join(flags)}]" if flags else ""
+
+        return f"Node({gen_str}, {height_str}, {criterion_str}) {flag_str}"
+    
+    __repr__ = __str__

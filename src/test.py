@@ -63,17 +63,15 @@ hierarchies = Hierarchies(
             utils.hierarchy_filepaths["workclass"],
             utils.hierarchy_filepaths["sex"],
             utils.hierarchy_filepaths["age"],
-            # utils.hierarchy_filepaths["education"],
-            # utils.hierarchy_filepaths["marital-status"],
+            utils.hierarchy_filepaths["education"],
+            utils.hierarchy_filepaths["marital-status"],
             # utils.hierarchy_filepaths["native-country"],
             # utils.hierarchy_filepaths["occupation"],
             # utils.hierarchy_filepaths["salary-class"],
-            # utils.hierarchy_filepaths["race"],
+            utils.hierarchy_filepaths["race"],
         ]
     ]
 )
-
-hierarchies.apply_mapping(None)
 
 # print("Generalization hierarchies read successfully.")
 
@@ -82,7 +80,7 @@ from lattice import Lattice
 
 lattice = Lattice(hierarchies)
 
-flash = Flash(lattice)
+flash = Flash(lattice, adult, 200)
 flash.run()
 # ]
 # print("Generalization hierarchies read successfully.")

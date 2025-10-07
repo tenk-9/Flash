@@ -28,12 +28,10 @@ class Hierarchies:
                 -1
             ]  # adult_hierarchy_marital-status.csv -> marital-status
             self.hierarchies[label] = Hierarchy(path, label)
+        self.col_names = list(self.hierarchies.keys())
 
     def __getitem__(self, key: int) -> "Hierarchy":
         return list(self.hierarchies.values())[key]
-
-    # def __getitem__(self, label: str) -> "Hierarchy":
-    #     return self.hierarchies[label]
 
     def __iter__(self):
         for hierarchy in self.hierarchies.values():
@@ -41,21 +39,6 @@ class Hierarchies:
 
     def __len__(self):
         return len(self.hierarchies)
-
-    def apply_mapping(self, df: pd.DataFrame) -> pd.DataFrame:
-        """
-        各hierarchyのint_mappingをdf全体に適用する
-        hierarchyに定義されていない列はそのまま
-
-        param: df: 変換前のdataframe
-        return: int_mapping適用後のdf
-        """
-        for hierarchy in self:
-            print(hierarchy.label)
-
-            # FIXME: ここの変換を実装 -> adultで動くかどうかテスト
-
-        return df
 
 
 class Hierarchy:
