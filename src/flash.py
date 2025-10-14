@@ -8,6 +8,18 @@ import pandas as pd
 
 
 class Flash:
+    """
+    Flashアルゴリズムにより、情報損失の最も少ないk匿名性を満たす一般化変換を探索する
+    Ref: https://ieeexplore.ieee.org/document/6406297
+
+    example:
+        hierarchies = Hierarchies(["hierarchy_0.csv", "hierarchy_1.csv", "hierarchy_2.csv"])
+        lattice = Lattice(hierarchies)
+        data = utils.fetch_dataset()
+        
+        flash = Flash(lattice, data, 10)
+        flash.run() > Node(0,2,1)
+    """
     # メンバ関数たちは純粋関数ではないが、論文の疑似コードと対応をとるためなので、許してください…
 
     def __init__(self, lattice: Lattice, raw_data: pd.DataFrame, k: int):
@@ -16,10 +28,10 @@ class Flash:
         self.k = k
 
     def run(self):
-        heap = queue.PriorityQueue()  # FIXME: 深いNodeと浅いNodeのどっちが優先される？
+        heap = queue.PriorityQueue()
         heap_optims = (
             queue.PriorityQueue()
-        )  # FIXME: 深いNodeと浅いNodeのどっちが優先される？
+        )
 
         # bottom-upな幅探索
         for bottom_level in range(self.lattice.max_height + 1):
@@ -53,10 +65,11 @@ class Flash:
 
     def find_path(self, start_node: Node) -> List[Node]:
         """
-        start_nodeを始点とする、TOPノードへのパスを構築
-        criterion等は考慮せず貪欲にやっていく
+        start_nodeを始点として、untaggedなNodeから構成されるパスを作成
+        TOPまでたどり着くか、上側の隣接Nodeがすべてtaggedになったら探索を終了する
+        パスを構成するNodeの候補が複数ある場合は、一番初めに知覚したNodeを追加する（criterion等による順位付けは行わない）
         param:
-            start_node: 始点のNodeクラス
+            start_node: 始点のNodeインスタンス
         return:
             Pathを構築するNodeのリスト
         """
@@ -92,8 +105,14 @@ class Flash:
         heap_optims: queue.PriorityQueue,
     ) -> None:
         """
-        pathについて二分探する
-        k匿名を満たすNodeは最良ノードの候補としてheap_optimsにメモしておく
+        self.find_path()で取得したパス内のNodeについて、二分探でk匿名を満たす最下Nodeを探索する
+        探索にあたり、k匿名を満たさないと判断されたNodeは次の探索始点Nodeとしてheapに追加
+        k匿名性を満たすNodeは最良Nodeの候補としてheap_optimsに追加
+        
+        args:
+            path (List[Node]): チェック対象のPath、大きいindexがTOPに近い並び順を想定
+            heap: 探索始点Nodeの候補priority-queue
+            heap_optim: k匿名なNodeのpriority-queue
         """
         low, high = 0, len(path) - 1
         optim: Node = None  # init.
