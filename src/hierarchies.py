@@ -6,16 +6,19 @@ import pandas as pd
 class Hierarchies:
     """
     各準識別子の一般化階層の定義を扱うクラス
-    インスタンス化:
-        Hierarchies(list_of_csv_paths): 引数に各準識別子の一般化階層が定義されたcsvのパスを渡す
-        memo: indexを用いた準識別子やHierarchy（一般化階層の定義クラス）へのアクセスでは、csvのpathの順番に依存する
-    メンバ変数:
-        self.hierarchies: 準識別子名をkey, Hierarchyをvalueとする辞書
-        self.col_names:   準識別子名のリスト i.e. list(self.hierarchies.keys())
-    アクセス:
-        Hierarchies[int]: int番目の準識別子のHierarchyを取得
-        __iter__:         for文等でiterativeなアクセスをすると、各準識別子のHierarchyを順番に返す
-        __len__:          準識別子の個数を返す
+
+    Attributes:
+        hierarchies: 準識別子名をkey, Hierarchyをvalueとする辞書 i.e. {"age": Hierarchy(...), "country": Hierarchy(...)}
+        col_names:   準識別子名のリスト i.e. list(self.hierarchies.keys())
+
+    Note:
+        - インデックスを用いてHierarchyを取得するとき、各準識別子のインデックスはインスタンス化時に指定したcsvのpathの順番に依存
+        - 準識別子名はcsvのファイル名から自動抽出される i.e. adult_hierarchy_marital-status.csv -> marital-status
+
+    examples:
+        hierarchies = Hierarchies(["hierarchy_0.csv", "hierarchy_1.csv", "hierarchy_2.csv"])
+        hierarchies[0] >> ( Hierarchy() instance defined by "hierarchy_0.csv" )
+
     """
 
     def __init__(self, hierarchy_csv_paths: List[Path]):
@@ -51,17 +54,23 @@ class Hierarchies:
 
 class Hierarchy:
     """
-    準識別子の一般化階層を表すクラス
-    インスタンス化:
-        Hierarchy(csv_path, qi_label): 一般化階層定義のファイルパス and 識別子名
-    メンバ変数:
-        hierarchy_df: 一般化階層のDF
-        hierarchy_df_int: 一般化階層の値をintにマッピングしたもの（論文内で使用しているが、本実装では使用しない）
-        hierarchy_dict: 一般化階層の変換辞書(DataFrame)
+    単一の準識別子の一般化階層を表すクラス
+
+    attiributes:
+        label (str): 準識別子の名前
+        hierarchy_df (pd.DataFrame): CSVから読み込んだ一般化階層のDataFrame
+        hierarchy_df_int (pd.DataFrame): 一般化階層の値をintにマッピングしたもの（論文内で使用しているが、本実装では使用しない）
+        hierarchy_dict: 一般化階層の変換DataFrame
         max_generalization_level: 当該準識別子の最大一般化レベル
         distinct_counts: 一般化レベルiにおけるユニークな値の数の配列
-    メンバ関数:
-        get_distinct_labels(level): 指定したlevelのdistinct_countsを返す
+
+    examples:
+        hierarchies = Hierarchies(["hierarchy_0.csv", "hierarchy_1.csv", "hierarchy_2.csv"])
+        hierarchy = hierarchies[0]
+        hierarchy.max_generalization_level >> 2
+        hierarchy.get_distinct_labels(0) >> 100
+        hierarchy.get_distinct_labels(1) >> 20
+        hierarchy.get_distinct_labels(2) >> 1
     """
 
     def __init__(self, hierarchy_csv_path: Path, label: str) -> None:
@@ -139,6 +148,12 @@ class Hierarchy:
     def get_distinct_labels(self, level: int) -> int:
         """
         指定された一般化レベルにおけるdistinctな値の数を取得
+
+        Args:
+        level (int): 一般化レベル（0から max_generalization_level まで）
+
+        Returns:
+            int: 指定されたレベルにおけるユニークな値の数
         """
         return self.distinct_counts[level]
 
