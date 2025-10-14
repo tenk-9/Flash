@@ -6,16 +6,23 @@ from hierarchies import Hierarchies
 class Node:
     """
     一般化変換のLatticeの要素となるNodeクラス
-    Lattice[a][b][c]には一般化変換(a,b,c)に対応するNodeクラスが格納される
+    - Lattice
+        - **List of Nodes**
+        - Hierarchies
+    
     attributes:
-        generalizationtuple: 一般化の定義を保持するタプル (例: (0,1,2) )
-        height: Nodeの一般化レベルの高さ
-        tagged: k匿名性を満たすNodeとしてマークされているかどうか
-        criterion: ノードの優先度指標 (c1,c2,c3のタプル)
-    functions:
-        getchildrentuple(): 子ノードのgeneralizationタプルをリストで返す (例: [(0,1,3), (0,2,2), (1,1,2)])
-        tag(): k匿名性を満たすNodeとしてマークする
-        __le__(): PriorityQueueやでの比較用, self<=other -> True
+        generalization_tuple (tuple): 各準識別子の一般化レベルを定義するtuple (例: (0,1,2) )
+        height (int): Node高さ、各準識別子の一般化レベルの和
+        tagged (bool): 探索アルゴリズムによってk匿名性の確認が行われたか否かを表すbool
+        criterion (tuple): ノードの優先度指標を表すベクトル note: self.calculate_criterion() is called in Lattice.__init__()
+    
+    example:
+        node = Lattice[(0,1,2)]
+        node.generalization_tuple >> (0,1,2)
+        node.height >> 3
+        node.criterion >> (3, 0.5, 0.4666)
+        node.get_upper_neighbor_index(hierarchies) >> [(0,1,3), (0,2,2), (1,1,2)]
+        node.get_lower_neighbor_index(hierarchies) >> [(0,1,1), (0,0,2)]
     """
 
     def __init__(self, generalization_tuple: tuple):
@@ -31,7 +38,7 @@ class Node:
 
     def calculate_criterion(self, hierarchies: "Hierarchies") -> None:
         """
-        ノードの優先度指標を計算して設定する
+        ノードの優先度指標を計算する
         detail: section 5-B in the paper
         """
         # 一般化レベルの高さ
@@ -55,8 +62,11 @@ class Node:
 
     def get_upper_neighbor_index(self, hierarchies: Hierarchies) -> List[tuple]:
         """
-        このノードの上側nodeのgeneralizationタプルをリストで返す
-        return: list of upper-child nodes' generalization tuples
+        このノードに隣接した上側nodeのgeneralizationタプルをリストで返す
+        args:
+            hierarchies: Hierarchies インスタンス
+        return:
+            List[tuple]: list of upper-child nodes' generalization tuples
         """
         children = []
         for i in range(len(self.generalization_tuple)):
@@ -71,8 +81,11 @@ class Node:
     
     def get_lower_neighbor_index(self, hierarchies: Hierarchies) -> List[tuple]:
         """
-        このノードの下側nodeのgeneralizationタプルをリストで返す
-        return: list of lower-child nodes' generalization tuples
+        このノードに隣接した下側nodeのgeneralizationタプルをリストで返す
+        args:
+            hierarchies: Hierarchies インスタンス
+        return:
+            List[tuple]: list of lower-child nodes' generalization tuples
         """
         children = []
         for i in range(len(self.generalization_tuple)):
