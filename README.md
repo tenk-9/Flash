@@ -5,13 +5,6 @@ k-匿名化アルゴリズム Flash のPython実装です。
 ## 概要
 Flashは、データセットのk-匿名性を担保しつつ、情報損失を最小化する最適な一般化変換を効率的に探索するアルゴリズムです。Bottom-upな探索と予測タグ付けを組み合わせることで、効率的にk-匿名性を満たす最適解（情報損失が最小の一般化変換）を探索します。
 
-### Incognitoとの違い
-- **Incognito**: k-匿名性を満たす**すべての**一般化変換を列挙
-- **Flash**: k-匿名性を満たす**最適な**一般化変換を1つ発見（情報損失が最小）
-
-Flashは最適化問題として扱うため、多数の解から選択する必要がなく、実用的な匿名化処理に適しています。
-
-### 参考文献
 > [Kohlmayer, F., *et al.*, "Flash: Efficient, Stable and Optimal K-Anonymity." *In Proc. Privacy, Security, Risk and Trust and 2012 International Confernece on Social Computing*, 2012.](https://ieeexplore.ieee.org/document/6406297)
 
 ## セットアップ
