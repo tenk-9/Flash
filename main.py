@@ -1,7 +1,8 @@
 import argparse
 
 from src import utils
-from src.incognito import Incognito
+from src.flash import Flash
+from src.lattice import Lattice
 from src.utils import vprint
 
 # parse command line arguments
@@ -70,18 +71,19 @@ if args.dropna:
 
 # read hierarchies definition
 vprint(f"Reading generalization hierarchies for {args.q_cols}...")
-hierarchy = utils.read_hierarchies_by_col_names(args.q_cols)
-# filter hierarchy
-hierarchy = hierarchy[(hierarchy["child_level"] == 0)]
+hierarchies = utils.read_hierarchies_by_col_names(args.q_cols)
 
-# incognito
-print(f"Starting Incognito... with k={args.k} and quasi-identifiers: {args.q_cols}")
-incognito = Incognito(dataset, hierarchy, args.k)
-incognito.run()
-incognito.print_result()
+# init generalization lattice
+lattice = Lattice(hierarchies)
+
+# Flash
+print(f"Starting Flash... with k={args.k} and quasi-identifiers: {args.q_cols}")
+flash = Flash(lattice, dataset, args.k)
+flash.run()
+flash.print_result()
 if utils.VERBOSE:
-    incognito.verify_result()
+    flash.verify_result()
 
 # result here
-result = incognito.get_result()
+result = flash.get_result()
 vprint(result)

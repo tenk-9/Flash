@@ -36,12 +36,12 @@ class Flash:
 
         # bottom-upな幅探索
         for bottom_level in range(self.lattice.max_height + 1):
-            print(
+            vprint(
                 f"===============level: {bottom_level}, {len(self.lattice.get_nodes_at_height(bottom_level))}"
             )
             for node in self.lattice.get_nodes_at_height(bottom_level):
                 if not node.tagged:
-                    print(f"path from {node}")
+                    vprint(f"path from {node}")
 
                     # 深さ優先にpathを探索
                     path = self.find_path(node)
@@ -138,7 +138,7 @@ class Flash:
         while low <= high:
             mid = (low + high) // 2
             node = path[mid]
-            print(f"k-ano check @ {node}")
+            vprint(f"k-ano check @ {node}")
             node.tag()
 
             # tupleで定義された一般化変換を実施
@@ -155,7 +155,7 @@ class Flash:
                 node.check_as_k_ano()
 
                 # 上側のnodeについて、k_ano=Trueとして予測タグ付けする
-                print("tagging_upper")
+                vprint("tagging_upper")
                 self._tagging_upper_nodes(node)
 
                 high = mid - 1
@@ -165,7 +165,7 @@ class Flash:
                 heap.put(node)
 
                 # 下側のnodeについて、k_ano=Falseとして予測タグ付けする
-                print("tagging_lower")
+                vprint("tagging_lower")
                 self._tagging_lower_nodes(node)
 
                 low = mid + 1
