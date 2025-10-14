@@ -52,9 +52,16 @@ class Hierarchies:
 class Hierarchy:
     """
     準識別子の一般化階層を表すクラス
-    .max_generalization_levelで最大の一般化レベルを取得可能
-    .get_distinct_labels(level)でそのレベルのdistinctな値の数を取得可能
-    __getitem__(level)で変換テーブルにアクセス可能
+    インスタンス化:
+        Hierarchy(csv_path, qi_label): 一般化階層定義のファイルパス and 識別子名
+    メンバ変数:
+        hierarchy_df: 一般化階層のDF
+        hierarchy_df_int: 一般化階層の値をintにマッピングしたもの（論文内で使用しているが、本実装では使用しない）
+        hierarchy_dict: 一般化階層の変換辞書(DataFrame)
+        max_generalization_level: 当該準識別子の最大一般化レベル
+        distinct_counts: 一般化レベルiにおけるユニークな値の数の配列
+    メンバ関数:
+        get_distinct_labels(level): 指定したlevelのdistinct_countsを返す
     """
 
     def __init__(self, hierarchy_csv_path: Path, label: str) -> None:
@@ -108,7 +115,13 @@ class Hierarchy:
     def _build_dict_hierarchy(self, df: pd.DataFrame) -> pd.DataFrame:
         """
         読み込んだcsvから、辞書形式のhierarchyを構築する
-
+        return: hierarchyを表現する辞書DataFrame
+                                child child_level              parent parent_level
+            0      Married-civ-spouse           0      spouse present            1
+            1                Divorced           0  spouse not present            1
+            ...
+            7      Married-civ-spouse           0                   *            2
+            ...
         """
         hierarchy_df = pd.DataFrame(
             columns=["child", "child_level", "parent", "parent_level"]
@@ -121,7 +134,6 @@ class Hierarchy:
                 append_df["child_level"] = child_col
                 append_df["parent_level"] = parent_col
                 hierarchy_df = pd.concat([hierarchy_df, append_df], ignore_index=True)
-
         return hierarchy_df
 
     def get_distinct_labels(self, level: int) -> int:
