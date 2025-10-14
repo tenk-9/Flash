@@ -4,9 +4,9 @@ from typing import List
 import numpy as np
 
 
-from node import Node
-from utils import vprint
-from hierarchies import Hierarchies
+from .node import Node
+from .utils import vprint
+from .hierarchies import Hierarchies
 
 
 class Lattice:
@@ -38,9 +38,6 @@ class Lattice:
     """
 
     def __init__(self, hierarchies: Hierarchies) -> None:
-        """
-        Q: 準識別子のリスト
-        """
         # 一般化階層の定義クラス
         self.hierarchies: Hierarchies = hierarchies
         # Latticeの形状

@@ -1,7 +1,7 @@
 from typing import List
 import numpy as np
 
-from hierarchies import Hierarchies
+from .hierarchies import Hierarchies
 
 class Node:
     """
@@ -58,7 +58,7 @@ class Node:
                 for j, height in enumerate(self.generalization_tuple)
             ]
         )
-        self.criterion = (c1, c2, c3)
+        self.criterion = (c1, float(c2), float(c3))
 
     def get_upper_neighbor_index(self, hierarchies: Hierarchies) -> List[tuple]:
         """

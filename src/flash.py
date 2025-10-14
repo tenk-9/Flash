@@ -1,9 +1,10 @@
 from typing import List
 import queue
-from node import Node
-from lattice import Lattice
-from hierarchies import Hierarchies
-import df_operations
+from .node import Node
+from .lattice import Lattice
+from .hierarchies import Hierarchies
+from . import df_operations
+from .utils import vprint
 import pandas as pd
 
 
@@ -16,32 +17,31 @@ class Flash:
         hierarchies = Hierarchies(["hierarchy_0.csv", "hierarchy_1.csv", "hierarchy_2.csv"])
         lattice = Lattice(hierarchies)
         data = utils.fetch_dataset()
-        
+
         flash = Flash(lattice, data, 10)
         flash.run() > Node(0,2,1)
     """
+
     # メンバ関数たちは純粋関数ではないが、論文の疑似コードと対応をとるためなので、許してください…
 
     def __init__(self, lattice: Lattice, raw_data: pd.DataFrame, k: int):
         self.lattice = lattice
         self.raw_data_df = raw_data
         self.k = k
+        self.best_node = None
 
     def run(self):
         heap = queue.PriorityQueue()
-        heap_optims = (
-            queue.PriorityQueue()
-        )
+        heap_optims = queue.PriorityQueue()
 
         # bottom-upな幅探索
         for bottom_level in range(self.lattice.max_height + 1):
-            print(
+            vprint(
                 f"===============level: {bottom_level}, {len(self.lattice.get_nodes_at_height(bottom_level))}"
             )
             for node in self.lattice.get_nodes_at_height(bottom_level):
                 if not node.tagged:
-
-                    print(f"path from {node}")
+                    vprint(f"path from {node}")
 
                     # 深さ優先にpathを探索
                     path = self.find_path(node)
@@ -60,8 +60,24 @@ class Flash:
                                 path = self.find_path(child)
                                 self.check_path(path, heap, heap_optims)
 
-        print(heap_optims.queue)
-        print(heap_optims.get())
+        self.best_node = heap_optims.get()
+
+    def get_result(self) -> dict[Node, pd.DataFrame]:
+        """
+        実行結果を取得する
+        return:
+            dict: {最良の一般化変換を表すNode: 変換後のDataFrame}
+        """
+        if self.best_node is None:
+            raise ValueError("Flash.run() should be called before get_result().")
+
+        generalized_df = self._generalize(
+            self.raw_data_df,
+            self.lattice.hierarchies,
+            self.best_node.generalization_tuple,
+        )
+
+        return {self.best_node: generalized_df}
 
     def find_path(self, start_node: Node) -> List[Node]:
         """
@@ -108,7 +124,7 @@ class Flash:
         self.find_path()で取得したパス内のNodeについて、二分探でk匿名を満たす最下Nodeを探索する
         探索にあたり、k匿名を満たさないと判断されたNodeは次の探索始点Nodeとしてheapに追加
         k匿名性を満たすNodeは最良Nodeの候補としてheap_optimsに追加
-        
+
         args:
             path (List[Node]): チェック対象のPath、大きいindexがTOPに近い並び順を想定
             heap: 探索始点Nodeの候補priority-queue
@@ -122,7 +138,7 @@ class Flash:
         while low <= high:
             mid = (low + high) // 2
             node = path[mid]
-            print(f"k-ano check @ {node}")
+            vprint(f"k-ano check @ {node}")
             node.tag()
 
             # tupleで定義された一般化変換を実施
@@ -139,7 +155,7 @@ class Flash:
                 node.check_as_k_ano()
 
                 # 上側のnodeについて、k_ano=Trueとして予測タグ付けする
-                print("tagging_upper")
+                vprint("tagging_upper")
                 self._tagging_upper_nodes(node)
 
                 high = mid - 1
@@ -149,7 +165,7 @@ class Flash:
                 heap.put(node)
 
                 # 下側のnodeについて、k_ano=Falseとして予測タグ付けする
-                print("tagging_lower")
+                vprint("tagging_lower")
                 self._tagging_lower_nodes(node)
 
                 low = mid + 1
@@ -239,3 +255,74 @@ class Flash:
                 found_nodes.update(self._tagging_lower_nodes(lower_neighbor))
 
         return found_nodes
+
+    def print_result(self) -> None:
+        """
+        Flashの実行結果を表示する
+        """
+        if self.best_node is None:
+            print("\nFlash result: No solution found.")
+            return
+
+        print("\nFlash result:")
+        print(f"Best generalization found (k={self.k}):")
+
+        # 一般化レベルを準識別子名と共に表示
+        conditions = [
+            (col_name, level)
+            for col_name, level in zip(
+                self.lattice.hierarchies.col_names,
+                self.best_node.generalization_tuple,
+            )
+        ]
+        print(f"  {conditions}")
+        print(f"  Height: {self.best_node.height}")
+        print(f"  Criterion: {self.best_node.criterion}")
+        print()
+
+    def verify_result(self) -> bool:
+        """
+        Flashの実行結果を検証する
+
+        Returns:
+            bool: 検証結果 (True: 正常, False: 異常)
+        """
+        if self.best_node is None:
+            print("Verification failed: No solution found.")
+            return False
+
+        print("Verifying Flash result...")
+
+        # 最適ノードの一般化変換を適用
+        generalized_df = self._generalize(
+            self.raw_data_df,
+            self.lattice.hierarchies,
+            self.best_node.generalization_tuple,
+        )
+
+        # k-匿名性を確認
+        tar_col_names = self.lattice.hierarchies.col_names
+        k_anonymous = df_operations.is_k_anonymous(
+            generalized_df, tar_col_names, self.k
+        )
+
+        if not k_anonymous:
+            print(
+                f"Verification FAILED: Best node {self.best_node.generalization_tuple} "
+                f"does not satisfy k-anonymity (k={self.k})."
+            )
+            return False
+
+        print(
+            f"Verification PASSED: Best node {self.best_node.generalization_tuple} "
+            f"satisfies k-anonymity (k={self.k})."
+        )
+
+        # グループサイズの統計情報を表示（verbose時）
+        group_sizes = generalized_df.groupby(tar_col_names, dropna=False).size()
+        vprint(f"Group sizes:\n{group_sizes}")
+        vprint(f"Min group size: {group_sizes.min()}")
+        vprint(f"Max group size: {group_sizes.max()}")
+        vprint(f"Mean group size: {group_sizes.mean():.2f}")
+
+        return True

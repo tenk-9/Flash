@@ -2,6 +2,9 @@ from ucimlrepo import fetch_ucirepo
 import pandas as pd
 import os
 
+from .hierarchies import Hierarchies
+from pathlib import Path
+
 hierarchy_filepaths = {
     "workclass_": ".data/workClass.txt",
     "sex_": ".data/sex.txt",
@@ -182,28 +185,23 @@ def read_hierarchy_official_csv(file_path: str, col_name: str) -> pd.DataFrame:
     return hierarchy_df
 
 
-def read_hierarchies_by_col_names(col_names: list[str]) -> pd.DataFrame:
+def read_hierarchies_by_col_names(col_names: list[str]) -> Hierarchies:
     """
     read hierarchies from files by column names
     param col_names: list of column names to read hierarchies
     return: concatenated hierarchy df
     """
-    hierarchies = []
+    paths = []
     for col_name in col_names:
         if col_name in hierarchy_filepaths:
             if col_name.endswith("_"):
                 # unofficialな階層定義ファイルの場合
-                hierarchies.append(
-                    read_hierarchy(hierarchy_filepaths[col_name], col_name[:-1])
-                )
+                paths.append(Path(hierarchy_filepaths[col_name[:-1]]))
             else:
-                # officialな階層定義ファイルの場合
-                hierarchies.append(
-                    read_hierarchy_official_csv(hierarchy_filepaths[col_name], col_name)
-                )
+                paths.append(Path(hierarchy_filepaths[col_name]))
         else:
             raise ValueError(f"Unknown column name: {col_name}")
-    return pd.concat(hierarchies, ignore_index=True)
+    return Hierarchies(paths)
 
 
 def dropna(df: pd.DataFrame) -> pd.DataFrame:
