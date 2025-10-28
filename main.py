@@ -97,7 +97,7 @@ if args.output is None:
     q_cols_str = "_".join([col.rstrip("_") for col in args.q_cols])
     # 実行日時を追加
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    output_dir = f"result/result_{q_cols_str}_k{args.k}_{timestamp}"
+    output_dir = f"result/{args.dataset}_{q_cols_str}_k{args.k}_{timestamp}"
 else:
     output_dir = args.output
 
