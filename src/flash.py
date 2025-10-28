@@ -6,6 +6,9 @@ from .hierarchies import Hierarchies
 from . import df_operations
 from .utils import vprint
 import pandas as pd
+import json
+from pathlib import Path
+from datetime import datetime
 
 
 class Flash:
@@ -327,3 +330,63 @@ class Flash:
         vprint(f"Mean group size: {group_sizes.mean():.2f}")
 
         return True
+
+    def save_result(self, output_dir: str) -> None:
+        """
+        Flashの実行結果を指定されたディレクトリに保存する
+
+        Args:
+            output_dir: 出力先ディレクトリのパス
+        """
+        if self.best_node is None:
+            print("Cannot save result: No solution found.")
+            return
+
+        # 出力ディレクトリを作成
+        output_path = Path(output_dir)
+        output_path.mkdir(parents=True, exist_ok=True)
+
+        # 一般化変換後のDataFrameを取得
+        result = self.get_result()
+        node, generalized_df = list(result.items())[0]
+
+        # CSVとして保存
+        csv_path = output_path / "generalized_data.csv"
+        generalized_df.to_csv(csv_path, index=False)
+        print(f"Generalized data saved to: {csv_path}")
+
+        # メタデータを作成
+        tar_col_names = self.lattice.hierarchies.col_names
+        group_sizes = generalized_df.groupby(tar_col_names, dropna=False).size()
+
+        metadata = {
+            "k": self.k,
+            "quasi_identifiers": tar_col_names,
+            "generalization_levels": dict(zip(tar_col_names, node.generalization_tuple)),
+            "best_node": {
+                "generalization_tuple": node.generalization_tuple,
+                "height": node.height,
+                "criterion": {
+                    "c1": node.criterion[0],
+                    "c2": float(node.criterion[1]),
+                    "c3": float(node.criterion[2])
+                }
+            },
+            "data_statistics": {
+                "original_records": len(self.raw_data_df),
+                "generalized_records": len(generalized_df),
+                "min_group_size": int(group_sizes.min()),
+                "max_group_size": int(group_sizes.max()),
+                "mean_group_size": float(group_sizes.mean()),
+                "num_groups": len(group_sizes)
+            },
+            "execution_time": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        }
+
+        # JSONとして保存
+        json_path = output_path / "metadata.json"
+        with open(json_path, "w", encoding="utf-8") as f:
+            json.dump(metadata, f, indent=2, ensure_ascii=False)
+        print(f"Metadata saved to: {json_path}")
+
+        print(f"\nResults successfully saved to: {output_path.absolute()}")
