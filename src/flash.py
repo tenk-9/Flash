@@ -59,7 +59,8 @@ class Flash:
                             if not child.tagged:
                                 path = self.find_path(child)
                                 self.check_path(path, heap, heap_optims)
-
+        if heap_optims.empty():
+            raise Exception("No generalization satisfies this condition.")
         self.best_node = heap_optims.get()
 
     def get_result(self) -> dict[Node, pd.DataFrame]:
