@@ -30,6 +30,12 @@ $ conda env create -f conda_env.yaml
 $ uv run python main.py --k 10 --q_cols sex workclass marital-status
 ```
 
+#### 出力先を指定する場合
+```bash
+$ uv run python main.py --k 10 --q_cols sex workclass marital-status --output my_result
+```
+結果は`my_result/`ディレクトリに保存されます。`--output`を省略した場合は、`result/result_sex_workclass_marital-status_k10_20250128_123456/`のような形式で自動生成されます。
+
 #### 実行結果
 実行すると、k-匿名性を満たす最適な一般化変換（最小情報損失）が発見されます。結果として、最適なNodeオブジェクトと、それに対応する一般化変換済みのDataFrameが返されます。
 
@@ -43,7 +49,7 @@ Best generalization found (k=10):
 
 #### コマンドラインオプション
 ```
-usage: main.py [-h] [--dataset DATASET] [--k K] [--q_cols Q_COLS [Q_COLS ...]] [--verbose] [--dropna]
+usage: main.py [-h] [--dataset DATASET] [--k K] [--q_cols Q_COLS [Q_COLS ...]] [--verbose] [--dropna] [--output OUTPUT]
 
 options:
   -h, --help            ヘルプを表示
@@ -56,6 +62,8 @@ options:
   --dropna              NaNを含むレコードを削除
   --size_limit SIZE_LIMIT
                         デバッグ用: データセットのレコード数を制限
+  --output OUTPUT       結果の出力先ディレクトリ。未指定の場合は準識別子名、k値、
+                        タイムスタンプから自動生成（例: adult_sex_workclass_k10_20250128_123456）
 ```
 
 ## データと一般化階層について
