@@ -1,4 +1,5 @@
 import argparse
+from datetime import datetime
 
 from src import utils
 from src.flash import Flash
@@ -49,6 +50,12 @@ parser.add_argument(
     default=None,
     help="FOR DEBUG: Limit the size of the dataset to this number of records. If None, all records are used.",
 )
+parser.add_argument(
+    "--output",
+    type=str,
+    default=None,
+    help="Place to output result. If not specified, generates name from quasi-identifiers, k value, and timestamp.",
+)
 
 args = parser.parse_args()
 utils.set_verbose(args.verbose)
@@ -83,6 +90,19 @@ flash.run()
 flash.print_result()
 if utils.VERBOSE:
     flash.verify_result()
+
+# Generate output directory name if not specified
+if args.output is None:
+    # 準識別子をアンダースコア区切りで連結（'_'サフィックスは除去）
+    q_cols_str = "_".join([col.rstrip("_") for col in args.q_cols])
+    # 実行日時を追加
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    output_dir = f"result/result_{q_cols_str}_k{args.k}_{timestamp}"
+else:
+    output_dir = args.output
+
+# Save results
+flash.save_result(output_dir)
 
 # result here
 result = flash.get_result()
