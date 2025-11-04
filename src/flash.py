@@ -1,5 +1,6 @@
 from typing import List
 import queue
+import time
 from .node import Node
 from .lattice import Lattice
 from .hierarchies import Hierarchies
@@ -34,6 +35,8 @@ class Flash:
         self.best_node = None
 
     def run(self):
+        start_time = time.time()
+
         heap = queue.PriorityQueue()
         heap_optims = queue.PriorityQueue()
 
@@ -65,6 +68,9 @@ class Flash:
         if heap_optims.empty():
             raise Exception("No generalization satisfies this condition.")
         self.best_node = heap_optims.get()
+        
+        # memo execution time
+        self.execution_time = time.time() - start_time
 
     def get_result(self) -> dict[Node, pd.DataFrame]:
         """
@@ -282,6 +288,8 @@ class Flash:
         print(f"  {conditions}")
         print(f"  Height: {self.best_node.height}")
         print(f"  Criterion: {self.best_node.criterion}")
+        print()
+        print(f"  Execution time: {self.execution_time:.2f} seconds")
         print()
 
     def verify_result(self) -> bool:
