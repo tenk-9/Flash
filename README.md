@@ -53,7 +53,8 @@ usage: main.py [-h] [--dataset DATASET] [--k K] [--q_cols Q_COLS [Q_COLS ...]] [
 
 options:
   -h, --help            ヘルプを表示
-  --dataset DATASET     使用するデータセット（デフォルト: 'adult'、現在は'adult'のみ対応）
+  --dataset DATASET     使用するデータセット（デフォルト: 'adult'）
+                        サポート対象: adult, atus, cup, fars, ihis
   --k K                 k-匿名性のパラメータ（デフォルト: 10）
   --q_cols Q_COLS [Q_COLS ...]
                         一般化する準識別子のリスト（例: 'workclass', 'education'）
@@ -66,31 +67,47 @@ options:
                         タイムスタンプから自動生成（例: adult_sex_workclass_k10_20250128_123456）
 ```
 
-## データと一般化階層について
+## ディレクトリ構造
 
-### ディレクトリ構造
 ```
-.
-├── .data/
-│   ├── .hierarchy/          # 標準の一般化階層定義
-│   │   ├── adult_hierarchy_age.csv
-│   │   ├── adult_hierarchy_workclass.csv
-│   │   └── ...
-│   ├── sex.txt              # 独自の一般化階層定義
-│   └── workClass.txt
-├── main.py
-├── pyproject.toml
-└── src/
-    ├── flash.py
-    ├── lattice.py
-    ├── node.py
-    ├── hierarchies.py
-    └── ...
+Flash/
+├── Data/                          # データディレクトリ
+│   ├── adult/
+│   │   ├── adult.csv              # UCI Adult データセット
+│   │   └── hierarchies/           # 階層定義ファイル
+│   │       ├── age.csv
+│   │       ├── education.csv
+|   |       |   ...
+│   │       └── workclass.csv
+│   ├── atus/
+│   │   ├── atus.csv
+│   │   └── hierarchies/
+│   ├── cup/
+│   ├── fars/
+│   └── ihis/
+├── result/                        # 結果出力ディレクトリ
+│   └── [タイムスタンプ付きサブディレクトリ]
+│       ├── generalized_data.csv   # 一般化されたデータ
+│       └── metadata.json          # 実行メタデータ
+├── src/                           # ソースコード
+│   ├── __init__.py
+│   ├── flash.py                   # Flashアルゴリズム実装
+│   ├── lattice.py                 # 一般化lattice構造
+│   ├── node.py                    # Nodeクラス
+│   ├── hierarchies.py             # 階層管理
+│   ├── df_operations.py           # DataFrame操作
+│   └── utils.py                   # ユーティリティ関数
+├── main.py                        # エントリーポイント
+├── pyproject.toml                 # プロジェクト設定
+├── conda_env.yaml                 # Conda環境設定
+└── README.md                      # このファイル
 ```
+
+## データと一般化階層について
 
 ### 一般化階層の定義形式
 
-#### 標準形式（`.data/.hierarchy/`内）
+#### 標準形式（`Data/{dataset}/hierarchies/`内）
 セミコロン区切りで、左から右へ一般化の段階を定義します。
 ```
 Private;Non-Government;*
@@ -99,35 +116,3 @@ Federal-gov;Government;*
 Local-gov;Government;*
 ...
 ```
-
-#### 独自形式（`.data/`直下）
-タブのインデントで階層構造を表現します。
-```
-Work
-    Working
-        Individual
-            Private
-            ...
-    Not_working
-        Unemployed
-            Without-pay
-            ...
-        outlier
-            ?
-```
-
-### 独自の一般化階層を使う場合
-
-**利用方法：**
-```bash
-# 準識別子名の末尾に _ を付けて指定
-$ uv run python main.py --k 10 --q_cols sex_ workclass_
-```
-- 現在利用可能: `workclass_`, `sex_`
-
-**新しい独自階層を追加する場合：**
-1. `.data/`ディレクトリにファイルを配置
-2. `src/utils.py`の`hierarchy_filepaths`に以下の形式で追加
-   ```python
-   columnName_: "./data/fileName"
-   ```
