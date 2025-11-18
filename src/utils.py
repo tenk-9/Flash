@@ -5,20 +5,6 @@ import os
 from .hierarchies import Hierarchies
 from pathlib import Path
 
-hierarchy_filepaths = {
-    "workclass_": ".data/workClass.txt",
-    "sex_": ".data/sex.txt",
-    "age": ".data/.hierarchy/adult_hierarchy_age.csv",
-    "education": ".data/.hierarchy/adult_hierarchy_education.csv",
-    "marital-status": ".data/.hierarchy/adult_hierarchy_marital-status.csv",
-    "native-country": ".data/.hierarchy/adult_hierarchy_native-country.csv",
-    "occupation": ".data/.hierarchy/adult_hierarchy_occupation.csv",
-    "race": ".data/.hierarchy/adult_hierarchy_race.csv",
-    "salary-class": ".data/.hierarchy/adult_hierarchy_salary-class.csv",
-    "sex": ".data/.hierarchy/adult_hierarchy_sex.csv",
-    "workclass": ".data/.hierarchy/adult_hierarchy_workclass.csv",
-}
-
 
 def set_verbose(verbose: bool) -> None:
     """
@@ -214,22 +200,22 @@ def read_hierarchy_official_csv(file_path: str, col_name: str) -> pd.DataFrame:
     return hierarchy_df
 
 
-def read_hierarchies_by_col_names(col_names: list[str]) -> Hierarchies:
+def read_hierarchies_by_col_names(
+    col_names: list[str], hierarchies_dir: str
+) -> Hierarchies:
     """
     read hierarchies from files by column names
-    param col_names: list of column names to read hierarchies
+    param
+        col_names: list of column names to read hierarchies
+        hierarchies_dir: dir of hierarchies listed
     return: concatenated hierarchy df
     """
+    if not os.path.exists(hierarchies_dir):
+        raise ValueError(f"Hierarchies dir: {hierarchies_dir} is not exists.")
+
     paths = []
     for col_name in col_names:
-        if col_name in hierarchy_filepaths:
-            if col_name.endswith("_"):
-                # unofficialな階層定義ファイルの場合
-                paths.append(Path(hierarchy_filepaths[col_name[:-1]]))
-            else:
-                paths.append(Path(hierarchy_filepaths[col_name]))
-        else:
-            raise ValueError(f"Unknown column name: {col_name}")
+        paths.append(Path(hierarchies_dir, f"{col_name}.csv"))
     return Hierarchies(paths)
 
 
