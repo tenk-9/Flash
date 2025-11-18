@@ -18,7 +18,7 @@ parser.add_argument(
     "--k",
     type=int,
     default=10,
-    help="k-anonymity parameter (default: 20)",
+    help="k-anonymity parameter (default: 10)",
 )
 parser.add_argument(
     "--q_cols",
