@@ -94,14 +94,6 @@ def read_dataset(dataset_name: str) -> pd.DataFrame:
     return data
 
 
-def fetch_dataset_csv() -> None:
-    """
-    save adult dataset as a csv file
-    """
-    adult = fetch_dataset()
-    adult.to_csv("adult.csv")
-
-
 def read_hierarchy(file_path: str, col_name: str) -> pd.DataFrame:
     """
     階層定義ファイルを読み、下位階層から上位階層への逆引きリンク集を返す
