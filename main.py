@@ -12,7 +12,7 @@ parser.add_argument(
     "--dataset",
     type=str,
     default="adult",
-    help="Dataset to use (default: 'adult'). Currently only 'adult' is supported.",
+    help="Dataset to use (default: 'adult'). Supported dataset: adult, atus, cup, fars, ihis.",
 )
 parser.add_argument(
     "--k",
@@ -62,7 +62,7 @@ utils.set_verbose(args.verbose)
 
 # fetch dataset
 vprint("Fetching dataset:", args.dataset)
-dataset = utils.fetch_dataset(args.dataset)
+dataset = utils.read_dataset(args.dataset)
 vprint(f"Dataset fetched: {dataset.shape[0]} records.")
 
 # limit dataset size if specified

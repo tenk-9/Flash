@@ -36,24 +36,61 @@ def vprint(*args, **kwargs) -> None:
         print(*args, **kwargs)
 
 
-def fetch_dataset(dataset_name: str = "adult") -> pd.DataFrame:
+# def fetch_dataset(dataset_name: str = "adult") -> pd.DataFrame:
+#     """
+#     fetch adult dataset from UCI Machine Learning Repository (https://archive.ics.uci.edu/dataset/2/adult)
+#     RETURN: adult dataset as a pandas dataframe
+#     """
+#     if dataset_name not in [
+#         "adult",
+#     ]:
+#         raise ValueError(f"Unknown dataset name: {dataset_name}")
+
+#     # Fetch dataset
+#     if os.path.exists(f".data/{dataset_name}.csv"):
+#         data = pd.read_csv(f".data/{dataset_name}.csv", index_col=0)
+#     else:
+#         adult = fetch_ucirepo(id=2)
+#         data = adult.data.original
+#         data.columns = adult.data.headers
+#         data.to_csv(f".data/{dataset_name}.csv")
+#     return data
+
+
+def read_dataset(dataset_name: str) -> pd.DataFrame:
     """
-    fetch adult dataset from UCI Machine Learning Repository (https://archive.ics.uci.edu/dataset/2/adult)
-    RETURN: adult dataset as a pandas dataframe
+    データセットを読み込む
+    Dataset directory should be stored like:
+    ./Data/
+        dataset_name/
+            dataset_name.csv
+            hierarchies/
+                age.csv
+                sex.csv
+                ...
+        ...
+
+    param: dataset_name: データセット名
+
+    return: pd.Dataframe: 読み込んだデータセットのDF
     """
     if dataset_name not in [
         "adult",
+        "atus",
+        "cup",
+        "fars",
+        "ihis",
     ]:
         raise ValueError(f"Unknown dataset name: {dataset_name}")
 
-    # Fetch dataset
-    if os.path.exists(f".data/{dataset_name}.csv"):
-        data = pd.read_csv(f".data/{dataset_name}.csv", index_col=0)
+    # read dataset
+    if os.path.exists(f"Data/{dataset_name}/{dataset_name}.csv"):
+        data = pd.read_csv(f"Data/{dataset_name}/{dataset_name}.csv", sep=";")
     else:
-        adult = fetch_ucirepo(id=2)
-        data = adult.data.original
-        data.columns = adult.data.headers
-        data.to_csv(f".data/{dataset_name}.csv")
+        raise ValueError(
+            f"Dataset file (Data/{dataset_name}/{dataset_name}.csv) not exist."
+        )
+
     return data
 
 
