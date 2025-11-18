@@ -68,7 +68,7 @@ class Flash:
         if heap_optims.empty():
             raise Exception("No generalization satisfies this condition.")
         self.best_node = heap_optims.get()
-        
+
         # memo execution time
         self.execution_time = time.time() - start_time
 
@@ -204,7 +204,10 @@ class Flash:
             value_mapping["column"] = col_name
 
             generalization_mappings.append(
-                value_mapping[value_mapping["parent_level"] == generalization_level]
+                value_mapping[
+                    (value_mapping["parent_level"] == generalization_level)
+                    & (value_mapping["child_level"] == 0)
+                ]
             )
         generalization_mappings = pd.concat(generalization_mappings, ignore_index=True)
 
@@ -370,15 +373,17 @@ class Flash:
         metadata = {
             "k": self.k,
             "quasi_identifiers": tar_col_names,
-            "generalization_levels": dict(zip(tar_col_names, node.generalization_tuple)),
+            "generalization_levels": dict(
+                zip(tar_col_names, node.generalization_tuple)
+            ),
             "best_node": {
                 "generalization_tuple": node.generalization_tuple,
                 "height": node.height,
                 "criterion": {
                     "c1": node.criterion[0],
                     "c2": float(node.criterion[1]),
-                    "c3": float(node.criterion[2])
-                }
+                    "c3": float(node.criterion[2]),
+                },
             },
             "data_statistics": {
                 "original_records": len(self.raw_data_df),
@@ -386,9 +391,9 @@ class Flash:
                 "min_group_size": int(group_sizes.min()),
                 "max_group_size": int(group_sizes.max()),
                 "mean_group_size": float(group_sizes.mean()),
-                "num_groups": len(group_sizes)
+                "num_groups": len(group_sizes),
             },
-            "execution_time": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+            "execution_time": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
         }
 
         # JSONとして保存
