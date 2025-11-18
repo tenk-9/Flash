@@ -78,7 +78,8 @@ if args.dropna:
 
 # read hierarchies definition
 vprint(f"Reading generalization hierarchies for {args.q_cols}...")
-hierarchies = utils.read_hierarchies_by_col_names(args.q_cols)
+hierarchies_dir = f"Data/{args.dataset}/hierarchies"
+hierarchies = utils.read_hierarchies_by_col_names(args.q_cols, hierarchies_dir)
 
 # init generalization lattice
 lattice = Lattice(hierarchies)
