@@ -66,6 +66,7 @@ def read_dataset(dataset_name: str) -> pd.DataFrame:
         "cup",
         "fars",
         "ihis",
+        "ACS13_ma",
     ]:
         raise ValueError(f"Unknown dataset name: {dataset_name}")
 
