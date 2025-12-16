@@ -1,0 +1,31 @@
+nohup: ignoring input
+Experiment: Flash
+Dataset: adult
+  QIs: ['sex', 'age', 'race', 'marital-status', 'education', 'native-country', 'workclass', 'salary-class']
+  k: 5
+    Iteration: 1/1
+Dataset: cup
+  QIs: ['AGE', 'GENDER', 'INCOME', 'MINRAMNT', 'NGIFTALL', 'STATE', 'ZIP']
+  k: 5
+    Iteration: 1/1
+Dataset: fars
+  QIs: ['iage', 'ideathday', 'ideathmon', 'ihispanic', 'iinjury', 'irace', 'isex']
+  k: 5
+    Iteration: 1/1
+Dataset: atus
+  QIs: ['Age', 'Birthplace', 'Citizenship status', 'Labor force status', 'Marital status', 'Race', 'Region', 'Sex']
+  k: 5
+    Iteration: 1/1
+Dataset: ihis
+  QIs: ['AGE', 'MARSTAT', 'PERNUM', 'QUARTER', 'RACEA', 'REGION', 'SEX', 'YEAR']
+  k: 5
+    Iteration: 1/1
+Dataset: ACS13_ma_15
+  QIs: ['AGEP', 'CIT', 'COW', 'DDRS', 'DEAR', 'DEYE', 'DOUT', 'DPHY', 'DREM', 'FER', 'GCL', 'HINS1', 'HINS2', 'HINS3', 'HINS4']
+  k: 5
+    Iteration: 1/1
+    Process finished for result/exp_20251216_151140/cup/AGE_GENDER_INCOME_MINRAMNT_NGIFTALL_STATE_ZIP/k5/iter1 with return code 0
+    Process finished for result/exp_20251216_151140/adult/sex_age_race_marital-status_education_native-country_workclass_salary-class/k5/iter1 with return code 0
+    Process finished for result/exp_20251216_151140/fars/iage_ideathday_ideathmon_ihispanic_iinjury_irace_isex/k5/iter1 with return code 0
+    Process finished for result/exp_20251216_151140/atus/Age_Birthplace_Citizenship status_Labor force status_Marital status_Race_Region_Sex/k5/iter1 with return code 0
+    Process finished for result/exp_20251216_151140/ihis/AGE_MARSTAT_PERNUM_QUARTER_RACEA_REGION_SEX_YEAR/k5/iter1 with return code 0

@@ -1,0 +1,14 @@
+Starting Flash... with k=5 and quasi-identifiers: ['Age', 'Birthplace', 'Citizenship status', 'Labor force status', 'Marital status', 'Race', 'Region', 'Sex']
+
+Flash result:
+Best generalization found (k=5):
+  [('Age', 0), ('Birthplace', 2), ('Citizenship status', 2), ('Labor force status', 2), ('Marital status', 2), ('Race', 2), ('Region', 0), ('Sex', 0)]
+  Height: 10
+  Criterion: (10, 0.625, 0.5592349562545916)
+
+  Execution time: 202.41 seconds
+
+Generalized data saved to: result/exp_20251216_151140/atus/Age_Birthplace_Citizenship status_Labor force status_Marital status_Race_Region_Sex/k5/iter1/generalized_data.csv
+Metadata saved to: result/exp_20251216_151140/atus/Age_Birthplace_Citizenship status_Labor force status_Marital status_Race_Region_Sex/k5/iter1/metadata.json
+
+Results successfully saved to: /home/tymgt/Projects/Flash/result/exp_20251216_151140/atus/Age_Birthplace_Citizenship status_Labor force status_Marital status_Race_Region_Sex/k5/iter1

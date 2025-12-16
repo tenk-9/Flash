@@ -1,0 +1,14 @@
+Starting Flash... with k=5 and quasi-identifiers: ['AGE', 'GENDER', 'INCOME', 'MINRAMNT', 'NGIFTALL', 'STATE', 'ZIP']
+
+Flash result:
+Best generalization found (k=5):
+  [('AGE', 2), ('GENDER', 1), ('INCOME', 1), ('MINRAMNT', 4), ('NGIFTALL', 4), ('STATE', 1), ('ZIP', 5)]
+  Height: 18
+  Criterion: (18, 0.8571428571428571, 0.9174745925026079)
+
+  Execution time: 9.61 seconds
+
+Generalized data saved to: result/exp_20251216_151140/cup/AGE_GENDER_INCOME_MINRAMNT_NGIFTALL_STATE_ZIP/k5/iter1/generalized_data.csv
+Metadata saved to: result/exp_20251216_151140/cup/AGE_GENDER_INCOME_MINRAMNT_NGIFTALL_STATE_ZIP/k5/iter1/metadata.json
+
+Results successfully saved to: /home/tymgt/Projects/Flash/result/exp_20251216_151140/cup/AGE_GENDER_INCOME_MINRAMNT_NGIFTALL_STATE_ZIP/k5/iter1

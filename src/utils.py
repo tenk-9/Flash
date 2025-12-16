@@ -72,7 +72,9 @@ def read_dataset(dataset_name: str) -> pd.DataFrame:
 
     # read dataset
     if os.path.exists(f"Data/{dataset_name}/{dataset_name}.csv"):
-        data = pd.read_csv(f"Data/{dataset_name}/{dataset_name}.csv", sep=";")
+        # ACS13_ma uses comma separator, others use semicolon
+        sep = "," if dataset_name == "ACS13_ma" else ";"
+        data = pd.read_csv(f"Data/{dataset_name}/{dataset_name}.csv", sep=sep)
     else:
         raise ValueError(
             f"Dataset file (Data/{dataset_name}/{dataset_name}.csv) not exist."

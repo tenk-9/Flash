@@ -33,9 +33,10 @@ class Flash:
         self.raw_data_df = raw_data
         self.k = k
         self.best_node = None
+        self.check_count = 0
 
     def run(self):
-        start_time = time.time()
+        start_time = time.perf_counter()
 
         heap = queue.PriorityQueue()
         heap_optims = queue.PriorityQueue()
@@ -70,7 +71,7 @@ class Flash:
         self.best_node = heap_optims.get()
 
         # memo execution time
-        self.execution_time = time.time() - start_time
+        self.execution_time = time.perf_counter() - start_time
 
     def get_result(self) -> dict[Node, pd.DataFrame]:
         """
@@ -159,6 +160,7 @@ class Flash:
             # 一般化変換後のdfについて、k匿名性を確認
             # print("check k_ano")
             k_ano = df_operations.is_k_anonymous(generalized_df, tar_col_names, self.k)
+            self.check_count += 1
             if k_ano:
                 # k匿名なら、最良候補としてメモ
                 optim = node
@@ -393,7 +395,9 @@ class Flash:
                 "mean_group_size": float(group_sizes.mean()),
                 "num_groups": len(group_sizes),
             },
-            "execution_time": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+            "execution_time": self.execution_time,
+            "check_count": self.check_count,
+            "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
         }
 
         # JSONとして保存

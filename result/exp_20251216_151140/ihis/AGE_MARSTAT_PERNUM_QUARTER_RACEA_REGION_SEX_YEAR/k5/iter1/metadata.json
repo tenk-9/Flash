@@ -1,0 +1,52 @@
+{
+  "k": 5,
+  "quasi_identifiers": [
+    "AGE",
+    "MARSTAT",
+    "PERNUM",
+    "QUARTER",
+    "RACEA",
+    "REGION",
+    "SEX",
+    "YEAR"
+  ],
+  "generalization_levels": {
+    "AGE": 0,
+    "MARSTAT": 2,
+    "PERNUM": 3,
+    "QUARTER": 0,
+    "RACEA": 1,
+    "REGION": 0,
+    "SEX": 0,
+    "YEAR": 1
+  },
+  "best_node": {
+    "generalization_tuple": [
+      0,
+      2,
+      3,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "height": 7,
+    "criterion": {
+      "c1": 7,
+      "c2": 0.4,
+      "c3": 0.4535408834586465
+    }
+  },
+  "data_statistics": {
+    "original_records": 1193504,
+    "generalized_records": 1193504,
+    "min_group_size": 7,
+    "max_group_size": 427,
+    "mean_group_size": 144.56201550387595,
+    "num_groups": 8256
+  },
+  "execution_time": 411.30380512,
+  "check_count": 216,
+  "timestamp": "2025-12-16 15:18:54"
+}

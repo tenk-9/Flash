@@ -1,0 +1,50 @@
+{
+  "k": 5,
+  "quasi_identifiers": [
+    "age",
+    "education",
+    "marital-status",
+    "native-country",
+    "race",
+    "salary-class",
+    "sex",
+    "workclass"
+  ],
+  "generalization_levels": {
+    "age": 4,
+    "education": 3,
+    "marital-status": 2,
+    "native-country": 2,
+    "race": 1,
+    "salary-class": 0,
+    "sex": 0,
+    "workclass": 0
+  },
+  "best_node": {
+    "generalization_tuple": [
+      4,
+      3,
+      2,
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    "height": 12,
+    "criterion": {
+      "c1": 12,
+      "c2": 0.625,
+      "c3": 0.5700315766550522
+    }
+  },
+  "data_statistics": {
+    "original_records": 30162,
+    "generalized_records": 30162,
+    "min_group_size": 5,
+    "max_group_size": 10489,
+    "mean_group_size": 1160.076923076923,
+    "num_groups": 26
+  },
+  "execution_time": "2025-11-18 16:43:12"
+}

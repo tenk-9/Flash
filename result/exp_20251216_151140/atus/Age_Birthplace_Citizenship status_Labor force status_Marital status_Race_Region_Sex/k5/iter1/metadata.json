@@ -1,0 +1,52 @@
+{
+  "k": 5,
+  "quasi_identifiers": [
+    "Age",
+    "Birthplace",
+    "Citizenship status",
+    "Labor force status",
+    "Marital status",
+    "Race",
+    "Region",
+    "Sex"
+  ],
+  "generalization_levels": {
+    "Age": 0,
+    "Birthplace": 2,
+    "Citizenship status": 2,
+    "Labor force status": 2,
+    "Marital status": 2,
+    "Race": 2,
+    "Region": 0,
+    "Sex": 0
+  },
+  "best_node": {
+    "generalization_tuple": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0
+    ],
+    "height": 10,
+    "criterion": {
+      "c1": 10,
+      "c2": 0.625,
+      "c3": 0.5592349562545916
+    }
+  },
+  "data_statistics": {
+    "original_records": 539253,
+    "generalized_records": 539253,
+    "min_group_size": 73,
+    "max_group_size": 98688,
+    "mean_group_size": 817.05,
+    "num_groups": 660
+  },
+  "execution_time": 202.407358877,
+  "check_count": 229,
+  "timestamp": "2025-12-16 15:15:15"
+}

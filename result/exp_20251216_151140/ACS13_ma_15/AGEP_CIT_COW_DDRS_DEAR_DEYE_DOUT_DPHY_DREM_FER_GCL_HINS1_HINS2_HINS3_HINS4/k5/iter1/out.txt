@@ -1,0 +1,1 @@
+Starting Flash... with k=5 and quasi-identifiers: ['AGEP', 'CIT', 'COW', 'DDRS', 'DEAR', 'DEYE', 'DOUT', 'DPHY', 'DREM', 'FER', 'GCL', 'HINS1', 'HINS2', 'HINS3', 'HINS4']

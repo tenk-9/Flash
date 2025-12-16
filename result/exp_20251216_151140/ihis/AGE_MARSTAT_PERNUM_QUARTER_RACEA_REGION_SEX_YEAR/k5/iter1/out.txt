@@ -1,0 +1,14 @@
+Starting Flash... with k=5 and quasi-identifiers: ['AGE', 'MARSTAT', 'PERNUM', 'QUARTER', 'RACEA', 'REGION', 'SEX', 'YEAR']
+
+Flash result:
+Best generalization found (k=5):
+  [('AGE', 0), ('MARSTAT', 2), ('PERNUM', 3), ('QUARTER', 0), ('RACEA', 1), ('REGION', 0), ('SEX', 0), ('YEAR', 1)]
+  Height: 7
+  Criterion: (7, 0.4, 0.4535408834586465)
+
+  Execution time: 411.30 seconds
+
+Generalized data saved to: result/exp_20251216_151140/ihis/AGE_MARSTAT_PERNUM_QUARTER_RACEA_REGION_SEX_YEAR/k5/iter1/generalized_data.csv
+Metadata saved to: result/exp_20251216_151140/ihis/AGE_MARSTAT_PERNUM_QUARTER_RACEA_REGION_SEX_YEAR/k5/iter1/metadata.json
+
+Results successfully saved to: /home/tymgt/Projects/Flash/result/exp_20251216_151140/ihis/AGE_MARSTAT_PERNUM_QUARTER_RACEA_REGION_SEX_YEAR/k5/iter1

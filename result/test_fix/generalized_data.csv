@@ -1,0 +1,1001 @@
+AGEP,CIT,COW,DDRS,DEAR,DEYE,DOUT,DPHY,DREM,FER,GCL,HINS1,HINS2,HINS3,HINS4,HINS5,HINS6,HINS7,MAR,MARHD,MARHM,MARHW,MIG,MIL,PINCP,PWGTP,RELP,SCHG,SCHL,SEX
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,9000.0,21,Reference person,,Bachelor's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,49000.0,23,Husband/wife,,High school,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,700.0,25,Biological child,Grade 11,Grade 10,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,32,Adopted child,Grade 3,Grade 2,Female
+"[0, 10[",*,*,Yes,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,34,Adopted child,Grade 1,Kindergarten,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,166200.0,67,Reference person,,Bachelor's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,130000.0,55,Husband/wife,,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,35000.0,340,Reference person,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,17000.0,658,Housemate or roommate,College undergraduate,College dropout (>1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,9200.0,119,Reference person,,High school,Male
+"[40, 50[",*,*,No,No,No,No,0%,No,No,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,4800.0,99,Husband/wife,,High school,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,1000.0,18,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,64000.0,73,Reference person,,Bachelor's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,53900.0,68,Husband/wife,,High school,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,67,Biological child,Grade 4,Grade 3,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,67,Biological child,Grade 2,Grade 1,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,Yes,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,8800.0,117,Reference person,,College dropout (>1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,Yes,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,484000.0,98,Husband/wife,,College dropout (>1 year),Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,Yes,No,No,No,Never married,,,,Yes,,,79,Grandchild,Grade 2,Grade 1,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,Yes,No,No,No,Never married,,,,Yes,,,79,Grandchild,Grade 1,Grade 1,Female
+"[70, 80[",*,*,No,Yes,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Divorced,No,No,No,Yes,Never,59800.0,67,Reference person,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,34000.0,51,Reference person,,Bachelor's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,358000.0,47,Husband/wife,,Bachelor's degree,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,58,Biological child,Kindergarten,Preschool,Female
+"[40, 50[",*,*,No,No,No,No,0%,Yes,No,No,No,No,Yes,Yes,No,No,No,Never married,,,,No (different house),Never,11600.0,73,Reference person,College undergraduate,Bachelor's degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,4700.0,70,Biological child,College undergraduate,College dropout (>1 year),Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,4000.0,20,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[50, 60[",*,*,No,Yes,No,No,10% or 20%,No,,No,No,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,73,Reference person,,College dropout (<1 year),Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,No,No,No,No,No,Married,No,No,No,Yes,Veteran,95000.0,74,Husband/wife,,Bachelor's degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,No,Yes,No,No,No,No,No,Never married,,,,Yes,,0.0,70,Biological child,Grade 9,Grade 9,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,Yes,No,No,No,No,No,Never married,,,,Yes,Never,600.0,16,Noninstitutionalized quarter,College undergraduate,High school,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,25000.0,72,Reference person,,Master's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,107200.0,147,Reference person,College undergraduate,High school,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,25000.0,109,Husband/wife,Grade 12,Grade 12 (no diploma),Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,1200.0,90,Biological child,Grade 11,Grade 10,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No,Never,8000.0,56,Reference person,,Professional degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,73000.0,194,Reference person,,College dropout (>1 year),Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Veteran,486000.0,192,Husband/wife,,Master's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,82000.0,62,Reference person,,Bachelor's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,Yes,No,No,Yes,No,Widowed,No,No,Yes,Yes,Veteran,53700.0,67,Reference person,,GED,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,56000.0,144,Reference person,,High school,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,16000.0,159,Biological child,College undergraduate,College dropout (>1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,45400.0,53,Reference person,,College dropout (>1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,0.0,105,Sibling,,High school,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,55310.0,97,Reference person,,Grade 11,Female
+"[80, 90[",*,*,No,No,No,No,0%,No,,Yes,No,No,Yes,No,No,No,No,Divorced,No,No,No,Yes,Never,13000.0,94,Reference person,,Grade 8,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,9200.0,122,Adopted child,,College dropout (<1 year),Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,165,Grandchild,Grade 7,Grade 6,Female
+"[80, 90[",*,*,Yes,Yes,Yes,Yes,0%,Yes,,No,Yes,Yes,Yes,Yes,No,No,No,Married,No,No,No,No (different house),Veteran,39000.0,75,Institutionalized quarter,,High school,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,63000.0,96,Reference person,,College dropout (>1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,47800.0,115,Husband/wife,,High school,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,Yes,No,No,No,No,No,Never married,,,,Yes,Never,25000.0,82,Biological child,,Bachelor's degree,Female
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,12000.0,47,Reference person,,High school,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,24600.0,325,Reference person,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,30000.0,232,Unmarried partner,Graduate or professional school,Master's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,27000.0,114,Reference person,,College dropout (>1 year),Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,12000.0,118,Husband/wife,,College dropout (<1 year),Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,Yes,No,No,No,Never married,,,,Yes,,,111,Biological child,,,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,62000.0,59,Reference person,College undergraduate,Associate's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,52000.0,46,Husband/wife,,Professional degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,35000.0,60,Other nonrelative,,Doctorate degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,49000.0,70,Other nonrelative,Graduate or professional school,Master's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,72000.0,126,Reference person,,Master's degree,Female
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,Yes,No,No,Married,No,No,No,Yes,Veteran,42800.0,107,Reference person,,College dropout (<1 year),Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,13000.0,100,Husband/wife,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,80000.0,72,Reference person,,Master's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,25000.0,104,Reference person,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,50000.0,102,Husband/wife,,Associate's degree,Male
+"[0, 10[",*,*,Yes,No,No,,0%,Yes,,,Yes,No,Yes,Yes,No,No,No,Never married,,,,Yes,,,104,Biological child,Preschool,Preschool,Female
+"[50, 60[",*,*,No,No,No,Yes,10% or 20%,Yes,,No,No,No,No,Yes,No,Yes,No,Divorced,No,No,No,Yes,Veteran,10800.0,8,Noninstitutionalized quarter,,GED,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,109000.0,69,Reference person,,Master's degree,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Divorced,No,No,No,Yes,Never,51000.0,64,Unmarried partner,,Master's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,45000.0,63,Reference person,,College dropout (<1 year),Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,Yes,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,0.0,56,Husband/wife,,College dropout (>1 year),Female
+"[0, 10[",*,*,,No,No,,,,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,81,Biological child,,No schooling,Male
+"[0, 10[",*,*,,No,No,,,,,,No,No,No,Yes,No,No,No,Never married,,,,,,,68,Biological child,,,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,Yes,No,Married,No,No,No,Yes,Veteran,34600.0,35,Reference person,,College dropout (<1 year),Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,10900.0,38,Husband/wife,,High school,Female
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,20810.0,61,Reference person,,High school,Male
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,7710.0,54,Husband/wife,,High school,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,96000.0,57,Reference person,,Bachelor's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,35000.0,71,Husband/wife,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,No,No,No,No,No,Divorced,No,No,No,Yes,Never,41600.0,115,Reference person,,Associate's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,45000.0,47,Reference person,,Associate's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,50000.0,31,Husband/wife,,Associate's degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,Yes,No,No,Never married,,,,Yes,,0.0,46,Biological child,Grade 10,Grade 10,Female
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,Yes,Yes,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,13600.0,47,Parent,,Grade 3,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,62100.0,91,Reference person,,Associate's degree,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,13600.0,99,Reference person,,High school,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,38000.0,103,Husband/wife,,College dropout (<1 year),Female
+"[20, 30[",*,*,Yes,Yes,Yes,Yes,10% or 20%,Yes,No,,No,No,No,No,No,No,No,Never married,,,,Yes,Never,13700.0,52,Institutionalized quarter,,No schooling,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,106000.0,127,Reference person,,Master's degree,Male
+"[30, 40[",*,*,No,No,No,No,0%,No,No,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,35900.0,140,Husband/wife,,Bachelor's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Divorced,No,No,No,Yes,Never,40200.0,63,Reference person,,GED,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Separated,No,No,No,Yes,Never,78000.0,53,Reference person,,Associate's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,10800.0,113,Reference person,,Associate's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,32000.0,108,Husband/wife,,College dropout (<1 year),Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,88000.0,60,Reference person,,Master's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,No,No,No,No,No,No,No,Never married,,,,Yes,Never,21200.0,61,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,Yes,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,296300.0,125,Reference person,,Doctorate degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,80000.0,107,Husband/wife,,Bachelor's degree,Female
+"[90, 100[",*,*,Yes,No,No,Yes,0%,Yes,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,7000.0,8,Institutionalized quarter,,Bachelor's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Divorced,No,No,No,Yes,Never,39600.0,69,Reference person,,Bachelor's degree,Female
+"[60, 70[",*,*,No,Yes,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Divorced,No,No,No,Yes,Veteran,13000.0,54,Unmarried partner,,College dropout (<1 year),Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Divorced,No,No,No,Yes,Never,12200.0,152,Reference person,,Associate's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,8200.0,153,Unmarried partner,,High school,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,6500.0,18,Institutionalized quarter,,High school,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,60000.0,102,Reference person,,High school,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,36000.0,103,Husband/wife,,High school,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,60000.0,93,Reference person,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,98000.0,99,Husband/wife,,Master's degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,0.0,89,Biological child,Grade 10,Grade 10,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,0.0,89,Biological child,Grade 10,Grade 10,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,99,Biological child,Grade 4,Grade 4,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,55600.0,215,Reference person,,Grade 7,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,20800.0,162,Husband/wife,,Grade 4,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,0.0,365,Biological child,Grade 9,Grade 9,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,182,Biological child,Grade 5,Grade 5,Female
+"[0, 10[",*,*,,No,No,,,,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,166,Biological child,,No schooling,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Separated,No,No,No,Yes,Veteran,8700.0,120,Reference person,,Grade 12 (no diploma),Male
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,No (different house),Veteran,19400.0,61,Reference person,,Grade 10,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,Yes,No,No,No,Married,No,No,No,No (different house),Never,6400.0,53,Husband/wife,,High school,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,No (different house),Never,42200.0,78,Biological child,,High school,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,60000.0,51,Reference person,,Bachelor's degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,Yes,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,600.0,79,Biological child,,High school,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,No,Yes,No,No,Married,No,No,No,Yes,Active duty,62000.0,44,Noninstitutionalized quarter,Graduate or professional school,Bachelor's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Veteran,89000.0,11,Reference person,,Associate's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,6700.0,10,Husband/wife,,Associate's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,No,Yes,No,No,No,No,No,Never married,,,,Yes,Never,1700.0,67,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,40000.0,68,Reference person,,Associate's degree,Female
+"[50, 60[",*,*,No,Yes,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,165800.0,106,Reference person,,Doctorate degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,177000.0,134,Husband/wife,,Doctorate degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,Yes,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,80.0,93,Biological child,Grade 11,Grade 11,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,103,Biological child,Grade 6,Grade 6,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,56,Reference person,,College dropout (>1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,65,Husband/wife,Graduate or professional school,Master's degree,Male
+"[20, 30[",*,*,Yes,No,Yes,Yes,0%,Yes,,,No,Yes,No,Yes,No,No,No,Never married,,,,No (different house),Never,6000.0,78,Biological child,,GED,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,Yes,,No,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,0.0,35,Institutionalized quarter,,College dropout (<1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,112000.0,131,Reference person,,Associate's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,54000.0,132,Husband/wife,,Master's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,Yes,Yes,No,Married,No,No,No,Yes,Veteran,26500.0,239,Reference person,,College dropout (>1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,Yes,No,No,Married,No,No,No,Yes,Never,0.0,305,Husband/wife,,High school,Female
+"[20, 30[",*,*,Yes,Yes,No,Yes,0%,Yes,,,Yes,No,No,Yes,Yes,No,No,Never married,,,,Yes,Never,6500.0,290,Biological child,,Grade 12 (no diploma),Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,38000.0,35,Reference person,,College dropout (<1 year),Female
+"[60, 70[",*,*,No,Yes,No,No,10% or 20%,No,,No,No,No,No,No,No,No,No,Married,No,No,No,Yes,Never,35000.0,33,Husband/wife,,College dropout (<1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,No (different house),Never,-3200.0,67,Reference person,College undergraduate,College dropout (>1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,No (different house),Never,0.0,83,Other nonrelative,College undergraduate,College dropout (>1 year),Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,37200.0,53,Reference person,,Professional degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,8800.0,59,Reference person,,High school,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,54000.0,63,Husband/wife,,High school,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,13000.0,75,Biological child,Graduate or professional school,Bachelor's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,No (different house),Never,50000.0,73,Reference person,,Professional degree,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,72,Biological child,Grade 7,Grade 7,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,17000.0,207,Reference person,,High school,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,40000.0,220,Husband/wife,,High school,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,1500.0,220,Biological child,Grade 12,Grade 11,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,59,Reference person,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,160000.0,58,Husband/wife,,Bachelor's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,317,Reference person,,Master's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,70000.0,192,Husband/wife,,College dropout (>1 year),Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,245,Biological child,Grade 1,Kindergarten,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,209,Biological child,,No schooling,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Veteran,159000.0,112,Reference person,,Bachelor's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,66000.0,86,Husband/wife,,Professional degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,No,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,30000.0,187,Reference person,,College dropout (<1 year),Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,35000.0,143,Husband/wife,,Associate's degree,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,138,Biological child,Grade 4,Grade 3,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,138,Biological child,Grade 1,Grade 1,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,84000.0,62,Reference person,,Associate's degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,No,Yes,No,No,No,No,No,Never married,,,,No (different house),Never,4000.0,83,Noninstitutionalized quarter,College undergraduate,College dropout (<1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,484000.0,60,Reference person,,Bachelor's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,56,Husband/wife,,Bachelor's degree,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,Yes,,,61,Biological child,Grade 5,Grade 4,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,Yes,,,61,Biological child,Grade 1,Kindergarten,Male
+"[0, 10[",*,*,,No,No,,,,,,No,Yes,No,No,No,No,No,Never married,,,,Yes,,,50,Biological child,Preschool,Preschool,Male
+"[50, 60[",*,*,No,No,No,Yes,0%,Yes,,No,No,No,No,No,No,No,No,Never married,,,,Yes,Never,0.0,60,Institutionalized quarter,,Grade 8,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,8700.0,380,Reference person,,High school,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,0.0,200,Parent,,College dropout (>1 year),Female
+"[60, 70[",*,*,No,No,No,No,0%,No,,No,No,No,Yes,Yes,No,No,No,Married,No,No,No,No (different house),Never,10700.0,383,Reference person,,High school,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Married,No,No,No,No (different house),Never,3000.0,264,Husband/wife,,High school,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,,246,Biological child,Grade 10,Grade 9,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,148000.0,93,Reference person,,Associate's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,43000.0,98,Husband/wife,,Bachelor's degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,800.0,102,Biological child,Grade 12,Grade 11,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,200.0,86,Biological child,Grade 10,Grade 10,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,No (different house),Reserves,30000.0,39,Reference person,,Bachelor's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,No (different house),Never,100.0,36,Husband/wife,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,103080.0,197,Reference person,,Bachelor's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,45000.0,89,Reference person,,High school,Female
+"[60, 70[",*,*,No,No,No,No,0%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Veteran,0.0,83,Husband/wife,,College dropout (<1 year),Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,20000.0,5,Noninstitutionalized quarter,,Master's degree,Male
+"[60, 70[",*,*,No,Yes,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,41600.0,285,Reference person,,College dropout (>1 year),Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,0.0,30,Noninstitutionalized quarter,,High school,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Married,No,No,No,No (different house),Never,18000.0,106,Reference person,,College dropout (>1 year),Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Married,No,No,No,No (different house),Never,8000.0,114,Husband/wife,,High school,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,,81,Biological child,Grade 7,Grade 6,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,,95,Biological child,Grade 5,Grade 4,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,,81,Biological child,Grade 3,Grade 2,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,,96,Biological child,Grade 2,Grade 2,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,67000.0,74,Reference person,,Bachelor's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,30000.0,85,Husband/wife,,Bachelor's degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,No,Never,1500.0,22,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,32400.0,162,Reference person,,Bachelor's degree,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,101,Biological child,Grade 3,Grade 2,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,125000.0,74,Reference person,,Master's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,484000.0,79,Husband/wife,,Master's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,58000.0,54,Reference person,,Bachelor's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,No,No,No,No,No,Married,No,No,No,No (different house),Never,63000.0,79,Husband/wife,,College dropout (<1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,Yes,No,No,No,No,No,Never married,,,,Yes,Never,12000.0,30,Biological child,,College dropout (<1 year),Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,Yes,No,No,No,No,No,Never married,,,,Yes,Never,1900.0,44,Biological child,Grade 12,High school,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,Yes,No,No,No,No,No,Never married,,,,Yes,,,40,Biological child,Grade 3,Grade 3,Male
+"[50, 60[",*,*,No,No,No,Yes,0%,Yes,,No,No,No,Yes,Yes,No,No,No,Widowed,No,No,Yes,Yes,Never,14460.0,137,Reference person,,Associate's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,Yes,,No,Yes,No,No,No,No,No,No,Widowed,No,No,Yes,Yes,Reserves,27000.0,75,Reference person,,High school,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,Yes,Yes,No,Married,No,No,No,Yes,Veteran,225000.0,107,Reference person,,Doctorate degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,Yes,No,No,Married,No,No,No,Yes,Never,32000.0,105,Husband/wife,,High school,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,No,Yes,No,No,Never married,,,,Yes,Never,0.0,105,Biological child,Grade 11,Grade 10,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,Yes,No,No,No,No,No,Never married,,,,No (different house),Never,1000.0,34,Noninstitutionalized quarter,College undergraduate,College dropout (<1 year),Female
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,20000.0,126,Reference person,,Doctorate degree,Female
+"[80, 90[",*,*,No,Yes,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,25000.0,96,Husband/wife,,Associate's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,174500.0,43,Reference person,,Doctorate degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,130000.0,44,Husband/wife,,Master's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,43300.0,125,Reference person,,College dropout (>1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,84000.0,124,Unmarried partner,,College dropout (>1 year),Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,296000.0,130,Reference person,,Bachelor's degree,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,34300.0,112,Husband/wife,,Bachelor's degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,No,Yes,No,No,No,No,No,Never married,,,,No (different house),Never,1900.0,70,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,53470.0,60,Reference person,,Grade 11,Male
+"[70, 80[",*,*,No,No,No,No,0%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,13000.0,83,Husband/wife,,High school,Female
+"[70, 80[",*,*,Yes,Yes,No,Yes,0%,No,,No,No,No,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,15600.0,61,Reference person,,Grade 11,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,7800.0,57,Husband/wife,,Grade 11,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,Yes,No,Yes,No,No,No,Never married,,,,Yes,Never,10800.0,93,Biological child,,High school,Female
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,7600.0,105,Reference person,,No schooling,Female
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,7600.0,82,Husband/wife,,Grade 4,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,118000.0,60,Reference person,,Associate's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,60000.0,61,Husband/wife,,High school,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,No,Yes,No,No,Married,No,No,No,Yes,Never,78000.0,25,Reference person,,Bachelor's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,No,Yes,No,No,Married,No,No,No,Yes,Veteran,103000.0,40,Husband/wife,,Bachelor's degree,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,No,Yes,No,No,Never married,,,,Yes,,,23,Biological child,Kindergarten,Kindergarten,Male
+"[0, 10[",*,*,,No,No,,,,,,No,No,No,No,Yes,No,No,Never married,,,,Yes,,,48,Biological child,Preschool,Preschool,Male
+"[50, 60[",*,*,No,No,No,No,0%,Yes,,No,No,No,No,Yes,No,No,No,Divorced,No,No,No,Yes,Never,26000.0,61,Reference person,,Bachelor's degree,Male
+"[20, 30[",*,*,Yes,No,No,Yes,10% or 20%,Yes,,,No,Yes,No,No,No,No,No,Never married,,,,Yes,Never,14000.0,66,Biological child,,High school,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,60000.0,74,Reference person,,College dropout (>1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,92000.0,74,Husband/wife,,Master's degree,Male
+"[90, 100[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,12000.0,117,Reference person,,College dropout (>1 year),Female
+"[60, 70[",*,*,Yes,No,Yes,Yes,0%,Yes,,No,No,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,33600.0,65,Reference person,,Master's degree,Female
+"[60, 70[",*,*,No,Yes,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,36000.0,64,Husband/wife,,High school,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,No,No,No,No,No,Never married,,,,Yes,Never,6000.0,128,Reference person,,Bachelor's degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,Yes,Never,1200.0,8,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Male
+"[50, 60[",*,*,Yes,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,9680.0,67,Reference person,,GED,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,No,No,No,No,Married,No,No,No,Yes,Never,35000.0,71,Husband/wife,,GED,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,No,No,No,No,Married,No,No,No,Yes,Never,2000.0,82,Child-in-law,,College dropout (>1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,75000.0,24,Reference person,,Master's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,100000.0,24,Husband/wife,,Master's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,5000.0,40,Biological child,College undergraduate,College dropout (>1 year),Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Divorced,No,No,No,No (different house),Never,38800.0,51,Reference person,,High school,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,31404.0,71,Noninstitutionalized quarter,Graduate or professional school,Bachelor's degree,Male
+"[60, 70[",*,*,No,Yes,No,No,10% or 20%,Yes,,No,Yes,Yes,No,No,No,No,No,Married,No,No,No,Yes,Veteran,25000.0,63,Reference person,,GED,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,60000.0,70,Husband/wife,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,45000.0,78,Biological child,,High school,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,0.0,102,Biological child,,High school,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,36300.0,48,Reference person,,Bachelor's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,71000.0,53,Husband/wife,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,83000.0,56,Reference person,College undergraduate,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,41000.0,53,Roomer or boarder,,College dropout (<1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,54000.0,40,Roomer or boarder,,Bachelor's degree,Male
+"[60, 70[",*,*,No,Yes,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Veteran,220000.0,45,Reference person,,Bachelor's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,10000.0,41,Husband/wife,,Bachelor's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Separated,No,No,No,Yes,Never,40000.0,65,Reference person,,High school,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,No,No,No,No,Never married,,,,Yes,Never,14800.0,86,Biological child,,Grade 11,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,85000.0,345,Reference person,,Master's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,15000.0,290,Husband/wife,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,Yes,No,No,No (different house),Never,83000.0,68,Reference person,,Bachelor's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,100000.0,97,Housemate or roommate,,Professional degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,45000.0,81,Reference person,,High school,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,39000.0,87,Unmarried partner,Graduate or professional school,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,0.0,78,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,Yes,Never,1300.0,81,Noninstitutionalized quarter,College undergraduate,High school,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,No,No,No,No,Married,No,No,No,Yes,Never,35000.0,141,Reference person,,Doctorate degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,Yes,No,No,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,104,Husband/wife,,College dropout (>1 year),Female
+"[0, 10[",*,*,,No,No,,,,,,No,Yes,No,No,No,No,No,Never married,,,,,,,119,Biological child,,,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,95500.0,59,Reference person,,Bachelor's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,25000.0,58,Husband/wife,,Master's degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,2500.0,59,Biological child,College undergraduate,College dropout (>1 year),Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,Yes,No,No,No,No,No,Never married,,,,Yes,Never,400.0,59,Noninstitutionalized quarter,College undergraduate,High school,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,21450.0,92,Reference person,,Master's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,78000.0,60,Reference person,,College dropout (<1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,40200.0,47,Husband/wife,,Associate's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,73500.0,107,Reference person,,College dropout (<1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,8000.0,120,Husband/wife,,High school,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,8000.0,156,Biological child,Graduate or professional school,Master's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,27000.0,38,Reference person,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,35000.0,26,Unmarried partner,College undergraduate,Associate's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,2500.0,216,Reference person,College undergraduate,College dropout (>1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,2000.0,331,Housemate or roommate,College undergraduate,College dropout (>1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,55500.0,68,Reference person,,Master's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,No,Yes,No,No,No,No,No,Never married,,,,Yes,Never,1900.0,84,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,11000.0,121,Reference person,,College dropout (>1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,23000.0,147,Housemate or roommate,,High school,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Divorced,No,No,No,Yes,Never,12000.0,29,Reference person,,College dropout (>1 year),Male
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,31000.0,67,Reference person,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,Yes,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,2700.0,84,Reference person,,High school,Female
+"[0, 10[",*,*,,No,No,,,,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,,105,Biological child,,,Female
+"[0, 10[",*,*,,No,No,,,,,,No,No,No,Yes,No,No,No,Never married,,,,,,,105,Biological child,,,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,16800.0,119,Unmarried partner,,High school,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,7200.0,64,Reference person,,College dropout (<1 year),Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,50000.0,74,Husband/wife,,High school,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,9300.0,60,Biological child,Grade 12,Grade 11,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,0.0,59,Biological child,Grade 10,Grade 9,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,63,Biological child,Grade 7,Grade 6,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,2000.0,69,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,140000.0,80,Reference person,,Bachelor's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,18000.0,83,Husband/wife,,Bachelor's degree,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,74,Biological child,Grade 7,Grade 6,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,75,Biological child,Grade 6,Grade 5,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,72,Biological child,Kindergarten,Preschool,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,Yes,No,No,No,No,No,Never married,,,,No (different house),Never,2200.0,41,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,50000.0,78,Reference person,,High school,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,40000.0,69,Husband/wife,,Associate's degree,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,52,Biological child,Grade 3,Grade 2,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,24000.0,67,Reference person,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,24000.0,38,Sibling,,Bachelor's degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,0.0,3,Institutionalized quarter,Grade 10,Grade 9,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,42700.0,58,Reference person,,Master's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,No,Yes,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,48000.0,100,Reference person,,College dropout (>1 year),Female
+"[50, 60[",*,*,No,No,No,No,0%,No,,Yes,No,No,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,9600.0,115,Husband/wife,,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Reserves,12500.0,224,Biological child,College undergraduate,College dropout (>1 year),Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,,,,124,Grandchild,,,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,Yes,,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,16200.0,174,Child-in-law,,High school,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,0.0,96,Foster child,Grade 10,Grade 9,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,Yes,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,0.0,96,Foster child,Grade 10,Grade 9,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,98,Foster child,Grade 9,Grade 8,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,Yes,No,Yes,Never,6300.0,52,Reference person,,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Married,No,Yes,No,Yes,Never,78000.0,72,Husband/wife,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,15500.0,207,Reference person,,Grade 5,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,0.0,114,Biological child,Grade 11,Grade 10,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,121,Biological child,Grade 6,Grade 5,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,0.0,109,Reference person,,Grade 10,Female
+"[50, 60[",*,*,No,Yes,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,19000.0,112,Husband/wife,,Grade 11,Male
+"[20, 30[",*,*,No,Yes,No,No,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,0.0,120,Biological child,,Grade 12 (no diploma),Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,0.0,208,Biological child,Grade 10,Grade 9,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,28000.0,22,Reference person,,College dropout (<1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,15000.0,24,Husband/wife,,Associate's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,18000.0,78,Reference person,College undergraduate,Associate's degree,Female
+"[50, 60[",*,*,No,Yes,Yes,No,0%,Yes,,No,No,No,No,Yes,No,No,No,Divorced,Yes,No,No,Yes,Never,14300.0,57,Reference person,,High school,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,49600.0,85,Reference person,,College dropout (>1 year),Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,40000.0,112,Sibling,,High school,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,28000.0,112,Sibling,College undergraduate,High school,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,8400.0,69,Parent,,No schooling,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,No,No,No,No,Never married,,,,Yes,Never,0.0,114,Housemate or roommate,Grade 12,Grade 12 (no diploma),Male
+"[50, 60[",*,*,No,No,No,Yes,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Divorced,No,No,No,Yes,Never,14300.0,63,Unmarried partner,,Grade 11,Female
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Divorced,No,No,No,Yes,Never,21400.0,34,Reference person,,Grade 8,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,Yes,,No,Yes,No,No,Yes,No,No,No,Divorced,No,No,No,Yes,Never,8400.0,38,Biological child,,Grade 8,Male
+"[50, 60[",*,*,No,No,No,No,0%,Yes,,No,No,No,Yes,Yes,No,No,No,Never married,,,,Yes,Never,15000.0,34,Unmarried partner,,Grade 12 (no diploma),Male
+"[20, 30[",*,*,No,No,No,Yes,10% or 20%,No,,,Yes,No,No,Yes,No,No,No,Never married,,,,Yes,Never,9941.0,29,Noninstitutionalized quarter,,Grade 12 (no diploma),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,Yes,Never,410.0,52,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Male
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Divorced,No,No,No,Yes,Never,25500.0,52,Reference person,,Associate's degree,Female
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,Yes,No,Never married,,,,Yes,Veteran,107300.0,142,Reference person,,Bachelor's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,Yes,No,Yes,No,Never married,,,,Yes,Veteran,19100.0,113,Unmarried partner,,GED,Male
+"[40, 50[",*,*,No,No,No,Yes,10% or 20%,No,No,No,Yes,No,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,12500.0,64,Reference person,,High school,Female
+"[40, 50[",*,*,No,No,No,No,0%,No,,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,0.0,57,Husband/wife,,High school,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,3500.0,56,Biological child,Grade 12,Grade 11,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,Yes,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,1500.0,64,Biological child,Grade 9,Grade 8,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,65,Biological child,Grade 7,Grade 6,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,15000.0,77,Reference person,Graduate or professional school,Master's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,36000.0,80,Husband/wife,College undergraduate,Associate's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,Yes,No,No,No,No,No,Married,No,No,No,No (different house),Never,67000.0,167,Reference person,,Professional degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,40000.0,69,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,No,No,No,Yes,No,No,No,No,No,Widowed,No,No,No,Yes,Never,484000.0,51,Reference person,,GED,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,No,Yes,No,No,No,No,No,Never married,,,,Yes,Never,0.0,83,Noninstitutionalized quarter,College undergraduate,High school,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,20000.0,77,Reference person,,GED,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,0.0,117,Biological child,,Grade 11,Male
+"[50, 60[",*,*,Yes,No,No,Yes,0%,No,,No,No,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,0.0,95,Unmarried partner,,Grade 9,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,45000.0,114,Reference person,,Associate's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,40000.0,120,Husband/wife,,High school,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,2100.0,8,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,10000.0,77,Reference person,,Bachelor's degree,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Reserves,254600.0,63,Husband/wife,,Bachelor's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,730000.0,66,Reference person,,Bachelor's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,484000.0,63,Husband/wife,,Professional degree,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,56,Biological child,Grade 3,Grade 3,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,55,Biological child,Kindergarten,Kindergarten,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,55,Biological child,Preschool,Preschool,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Veteran,80000.0,71,Reference person,,Professional degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,92000.0,66,Husband/wife,,Associate's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Married,No,No,No,No (different house),Never,2060.0,137,Reference person,,Master's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Married,No,No,No,No (different house),Never,40000.0,136,Husband/wife,,Bachelor's degree,Male
+"[0, 10[",*,*,,No,No,,,,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,,120,Biological child,,,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,65300.0,104,Reference person,,Bachelor's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,Yes,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,90000.0,129,Husband/wife,,Bachelor's degree,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,106,Biological child,Preschool,Preschool,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,106,Biological child,,,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Divorced,Yes,No,No,Yes,Never,16700.0,94,Reference person,,High school,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,Yes,Never,3000.0,67,Noninstitutionalized quarter,College undergraduate,High school,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,80000.0,81,Reference person,,Associate's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,10000.0,73,Biological child,,Master's degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,28000.0,69,Biological child,College undergraduate,College dropout (>1 year),Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,7500.0,85,Biological child,College undergraduate,College dropout (<1 year),Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,0.0,47,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,8500.0,67,Reference person,,Associate's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,10000.0,75,Housemate or roommate,,High school,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,12000.0,79,Other nonrelative,,High school,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,120000.0,74,Reference person,,Doctorate degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,26000.0,82,Reference person,,Master's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,85000.0,78,Husband/wife,,Master's degree,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),,,72,Biological child,Preschool,Preschool,Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),,,86,Biological child,Preschool,Preschool,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,20800.0,50,Reference person,,College dropout (>1 year),Female
+"[80, 90[",*,*,No,No,No,Yes,0%,No,,No,No,Yes,Yes,Yes,No,Yes,No,Married,No,No,No,Yes,Veteran,51000.0,52,Reference person,,Grade 8,Male
+"[80, 90[",*,*,No,Yes,Yes,Yes,0%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,4800.0,56,Husband/wife,,High school,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,15200.0,54,Reference person,,College dropout (>1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,185000.0,67,Reference person,,Master's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,69000.0,58,Reference person,,Associate's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,5000.0,50,Husband/wife,,High school,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,54,Adopted child,Grade 6,Grade 5,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,53000.0,133,Reference person,,Master's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Never married,,,,Yes,Never,508000.0,103,Reference person,,Master's degree,Female
+"[50, 60[",*,*,No,Yes,No,No,0%,Yes,No,No,No,No,No,Yes,No,No,No,Divorced,No,No,No,Yes,Never,0.0,77,Reference person,,College dropout (>1 year),Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,406000.0,57,Reference person,,Doctorate degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,9000.0,61,Husband/wife,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,2000.0,42,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Male
+"[80, 90[",*,*,No,Yes,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,11900.0,56,Reference person,,Grade 9,Female
+"[80, 90[",*,*,Yes,No,No,Yes,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Never married,,,,Yes,Never,20900.0,96,Institutionalized quarter,,High school,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,No,No,No,No,No,No,No,Never married,,,,Yes,Never,13200.0,68,Reference person,,Grade 2,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,85,Biological child,Grade 2,Grade 1,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,178500.0,51,Reference person,,Master's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,14000.0,59,Reference person,,Master's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,63000.0,64,Husband/wife,,Bachelor's degree,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,Yes,,,94,Biological child,Grade 8,Grade 8,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,Yes,,,120,Biological child,Grade 7,Grade 7,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,No,No,No,No,Never married,,,,No (different house),Never,8000.0,90,Noninstitutionalized quarter,Graduate or professional school,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,0.0,51,Reference person,,Grade 11,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,64000.0,62,Reference person,,Master's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,108000.0,102,Reference person,,Doctorate degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Reserves,60100.0,56,Reference person,,College dropout (<1 year),Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,22500.0,56,Husband/wife,,High school,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,47400.0,69,Reference person,,College dropout (<1 year),Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,2000.0,47,Biological child,,College dropout (<1 year),Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,51,Biological child,Grade 9,Grade 8,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,49400.0,71,Sibling,,College dropout (<1 year),Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,4000.0,49,Other relative,College undergraduate,College dropout (>1 year),Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,70,Other relative,Grade 7,Grade 7,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,60000.0,122,Reference person,College undergraduate,Bachelor's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Veteran,66000.0,125,Unmarried partner,,GED,Male
+"[80, 90[",*,*,Yes,Yes,No,No,0%,No,,No,No,Yes,Yes,No,No,No,No,Never married,,,,Yes,Never,0.0,50,Reference person,,College dropout (<1 year),Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,0.0,70,Noninstitutionalized quarter,College undergraduate,College dropout (<1 year),Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Reserves,56900.0,166,Reference person,,Bachelor's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,8000.0,174,Husband/wife,,Associate's degree,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,97200.0,32,Reference person,,Doctorate degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,27200.0,33,Husband/wife,,Master's degree,Female
+"[80, 90[",*,*,Yes,No,No,Yes,0%,Yes,,No,No,Yes,Yes,No,Yes,No,No,Married,No,No,No,No (different house),Veteran,17200.0,30,Noninstitutionalized quarter,,High school,Female
+"[30, 40[",*,*,No,No,No,No,0%,No,No,No,No,No,No,Yes,No,No,No,Divorced,No,No,No,No (different house),Never,17600.0,227,Reference person,,High school,Female
+"[20, 30[",*,*,No,Yes,Yes,No,0%,No,No,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,0.0,219,Biological child,,High school,Female
+"[10, 20[",*,*,No,Yes,No,No,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,9000.0,187,Biological child,Grade 10,Grade 9,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,Yes,No,Divorced,No,No,No,Yes,Veteran,63600.0,68,Reference person,,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,5900.0,200,Biological child,,College dropout (>1 year),Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,Yes,,,Yes,No,No,Yes,No,No,No,Never married,,,,Yes,Never,9000.0,172,Biological child,,High school,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,22900.0,236,Housemate or roommate,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,40000.0,102,Reference person,,College dropout (>1 year),Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),,0.0,77,Biological child,Grade 9,Grade 9,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,Yes,No,No,Married,No,No,No,No (different house),Never,65000.0,128,Other relative,,GED,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,150000.0,424,Reference person,,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,Yes,,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,85000.0,432,Husband/wife,,Master's degree,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,,,,377,Biological child,,,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,70000.0,97,Reference person,Graduate or professional school,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,64000.0,166,Housemate or roommate,,Master's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,30000.0,59,Reference person,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,35000.0,64,Housemate or roommate,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,47000.0,64,Housemate or roommate,,Master's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,47000.0,64,Housemate or roommate,,Master's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,97000.0,62,Reference person,,Bachelor's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,50000.0,232,Reference person,,Professional degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,199,Husband/wife,,Professional degree,Female
+"[80, 90[",*,*,Yes,No,Yes,Yes,0%,Yes,,No,No,Yes,Yes,Yes,No,No,No,Divorced,No,No,No,Yes,Never,7330.0,31,Institutionalized quarter,,Grade 9,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,21700.0,27,Reference person,,Bachelor's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,55000.0,29,Husband/wife,,Associate's degree,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,20,Biological child,Grade 3,Grade 2,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Widowed,No,No,No,Yes,Never,65500.0,65,Reference person,,High school,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,88,Reference person,,College dropout (>1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,56700.0,100,Husband/wife,,High school,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,No,Yes,No,No,No,No,No,Never married,,,,Yes,,0.0,126,Biological child,Grade 11,Grade 10,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,Yes,,,103,Biological child,Grade 5,Grade 4,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,Yes,,,103,Biological child,Grade 4,Grade 3,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,Yes,No,Yes,No,Never married,,,,Yes,Veteran,12100.0,123,Reference person,,Bachelor's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Veteran,50000.0,40,Reference person,,College dropout (>1 year),Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,50000.0,64,Sibling,,High school,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,No,No,No,No,Separated,No,No,No,Yes,Never,1500.0,47,Unmarried partner,,Associate's degree,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,117,Other nonrelative,Grade 1,Kindergarten,Female
+"[10, 20[",*,*,Yes,No,No,Yes,0%,No,,,No,Yes,No,No,No,No,No,Never married,,,,No (different house),,21800.0,22,Institutionalized quarter,Grade 9,Grade 8,Male
+"[80, 90[",*,*,Yes,No,Yes,Yes,0%,Yes,,No,No,No,Yes,Yes,No,No,No,Widowed,No,No,No,Yes,Never,12000.0,40,Noninstitutionalized quarter,,High school,Female
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,15450.0,27,Reference person,,College dropout (>1 year),Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,7000.0,24,Husband/wife,,High school,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,17300.0,31,Biological child,,High school,Female
+"[70, 80[",*,*,No,No,No,Yes,0%,No,,No,No,No,Yes,No,Yes,No,No,Married,No,No,No,Yes,Never,7500.0,92,Reference person,,High school,Female
+"[70, 80[",*,*,No,Yes,No,No,10% or 20%,No,,No,No,No,Yes,No,Yes,Yes,No,Married,No,No,No,Yes,Veteran,40300.0,102,Husband/wife,,Associate's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,Yes,No,No,No,Yes,No,No,No,No,No,Never married,,,,Yes,Never,50000.0,65,Reference person,,Professional degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,130030.0,94,Reference person,,Bachelor's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,59000.0,106,Husband/wife,,Master's degree,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),,,107,Biological child,Grade 2,Grade 2,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),,,108,Biological child,Grade 1,Grade 1,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,50000.0,67,Reference person,,GED,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,60000.0,49,Reference person,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,No,No,No,No,Married,No,No,No,Yes,Veteran,18200.0,120,Reference person,,High school,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,No,No,No,No,Married,No,No,No,Yes,Never,11700.0,115,Husband/wife,,Grade 12 (no diploma),Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,12000.0,104,Reference person,,Professional degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,200000.0,111,Husband/wife,,Doctorate degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,5000.0,122,Biological child,Grade 12,Grade 11,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,800.0,114,Biological child,Grade 11,Grade 10,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,0.0,101,Biological child,Grade 10,Grade 9,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,99,Biological child,Grade 7,Grade 6,Female
+"[90, 100[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,178800.0,56,Reference person,,Doctorate degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,8500.0,100,Reference person,,College dropout (>1 year),Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,60100.0,73,Reference person,,Bachelor's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,30000.0,64,Husband/wife,,Bachelor's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,225000.0,97,Reference person,,Master's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,123,Husband/wife,,Associate's degree,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,129,Biological child,Grade 8,Grade 8,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,127,Biological child,Grade 5,Grade 5,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,Yes,No,No,Yes,No,Widowed,No,No,No,Yes,Veteran,28200.0,64,Reference person,,Grade 11,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,2000.0,45,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,12000.0,62,Reference person,,High school,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Reserves,79500.0,61,Husband/wife,,College dropout (<1 year),Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,No,No,No,No,Married,No,No,No,No,Never,0.0,100,Reference person,Graduate or professional school,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,No,No,No,No,Married,No,No,No,No,Never,0.0,97,Husband/wife,,Bachelor's degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,No,No,No,No,No,No,No,Never married,,,,No,,0.0,93,Biological child,Grade 10,Grade 10,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,Yes,No,No,No,No,No,Married,No,No,No,No (different house),Never,9400.0,34,Reference person,Graduate or professional school,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,Yes,,No,No,No,Yes,No,No,No,Married,No,No,No,No (different house),Never,0.0,37,Husband/wife,,Bachelor's degree,Female
+"[0, 10[",*,*,,No,No,,,,,,No,No,No,Yes,No,No,No,Never married,,,,,,,42,Biological child,,,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Divorced,No,No,No,Yes,Never,70000.0,51,Reference person,,College dropout (>1 year),Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,22300.0,20,Reference person,,Associate's degree,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Reserves,37700.0,23,Husband/wife,,Bachelor's degree,Male
+"[70, 80[",*,*,No,Yes,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,14100.0,57,Reference person,,No schooling,Female
+"[40, 50[",*,*,No,Yes,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,27000.0,77,Biological child,,High school,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,49000.0,100,Reference person,College undergraduate,Associate's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,38100.0,209,Reference person,,Bachelor's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,40000.0,187,Husband/wife,,High school,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,111000.0,64,Reference person,,Master's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Never married,,,,Yes,Never,63000.0,52,Unmarried partner,,GED,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,40000.0,107,Reference person,,College dropout (<1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,40000.0,107,Husband/wife,,Associate's degree,Female
+"[60, 70[",*,*,No,Yes,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,54150.0,40,Reference person,,College dropout (<1 year),Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,12510.0,46,Husband/wife,,High school,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,28430.0,88,Reference person,,Associate's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,26000.0,200,Reference person,,Master's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,30000.0,256,Housemate or roommate,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,35000.0,255,Housemate or roommate,,Master's degree,Female
+"[50, 60[",*,*,No,No,No,No,0%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,No (different house),Veteran,13800.0,53,Reference person,,College dropout (<1 year),Male
+"[50, 60[",*,*,No,Yes,No,No,10% or 20%,No,,No,No,No,No,No,No,No,No,Divorced,No,No,No,No (different house),Never,10000.0,72,Institutionalized quarter,,College dropout (>1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,13000.0,211,Reference person,Grade 12,Grade 11,Female
+"[0, 10[",*,*,,No,No,,,,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,,153,Biological child,,,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,74000.0,81,Reference person,,Bachelor's degree,Male
+"[30, 40[",*,*,Yes,No,No,Yes,0%,Yes,No,No,No,No,No,No,No,No,No,Never married,,,,Yes,Never,0.0,88,Unmarried partner,,High school,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,78000.0,66,Reference person,,Master's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,65,Husband/wife,,Master's degree,Female
+"[70, 80[",*,*,No,No,Yes,Yes,10% or 20%,Yes,,No,No,No,Yes,No,No,No,No,Married,No,No,No,No (different house),Never,12000.0,110,Reference person,,Grade 4,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,No (different house),Never,6700.0,93,Husband/wife,,Grade 3,Female
+"[90, 100[",*,*,Yes,No,Yes,No,0%,No,,No,Yes,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,34800.0,9,Institutionalized quarter,,Associate's degree,Male
+"[80, 90[",*,*,Yes,No,No,Yes,0%,Yes,,No,No,Yes,Yes,No,Yes,No,No,Married,No,No,No,No (different house),Veteran,17200.0,44,Noninstitutionalized quarter,,High school,Female
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,Yes,No,Married,No,No,No,Yes,Veteran,23500.0,57,Reference person,,High school,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,7260.0,54,Husband/wife,,High school,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,Yes,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,34000.0,23,Reference person,,College dropout (>1 year),Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,Yes,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,45000.0,16,Husband/wife,,High school,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,24,Grandchild,Grade 6,Grade 5,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,Yes,No,No,No,Divorced,Yes,No,No,Yes,Never,37600.0,184,Reference person,,College dropout (>1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,64000.0,87,Reference person,,Bachelor's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,125000.0,92,Husband/wife,,Doctorate degree,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,95,Biological child,Grade 5,Grade 5,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,132,Biological child,Grade 3,Grade 3,Female
+"[70, 80[",*,*,No,Yes,Yes,No,10% or 20%,No,,No,No,No,Yes,No,No,Yes,No,Widowed,No,No,Yes,Yes,Veteran,19500.0,80,Reference person,,College dropout (<1 year),Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,55000.0,76,Reference person,,Bachelor's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,Yes,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,60000.0,72,Husband/wife,,Bachelor's degree,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,,,,81,Biological child,,,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,Yes,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Reserves,72600.0,35,Reference person,,College dropout (>1 year),Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Divorced,No,No,No,No (different house),Never,47400.0,58,Biological child,,Bachelor's degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,0.0,40,Grandchild,Grade 10,Grade 9,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,,52,Grandchild,Grade 3,Grade 3,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,8300.0,56,Reference person,,Associate's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Reserves,28000.0,57,Husband/wife,,Associate's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,84000.0,2,Noninstitutionalized quarter,,College dropout (>1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,No,No,No,No,No,Married,No,No,No,No (different house),Never,246000.0,29,Reference person,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,No,No,No,No,No,Married,No,No,No,No (different house),Never,246000.0,7,Husband/wife,,Master's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,90500.0,83,Reference person,,Master's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,76000.0,87,Husband/wife,,Doctorate degree,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,92,Biological child,Kindergarten,Preschool,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Veteran,55000.0,94,Reference person,,Bachelor's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,125000.0,107,Husband/wife,,Master's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,37000.0,97,Reference person,,Associate's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,46000.0,87,Husband/wife,,High school,Male
+"[70, 80[",*,*,No,Yes,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,4900.0,71,Reference person,,Bachelor's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,8400.0,71,Husband/wife,,Bachelor's degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,4000.0,61,Noninstitutionalized quarter,College undergraduate,College dropout (<1 year),Female
+"[90, 100[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,21700.0,59,Reference person,,College dropout (>1 year),Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,5000.0,14,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,No (different house),Reserves,42700.0,182,Reference person,,High school,Male
+"[80, 90[",*,*,No,No,No,Yes,10% or 20%,Yes,,No,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,14400.0,187,Parent-in-law,,High school,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,68800.0,126,Reference person,College undergraduate,High school,Female
+"[0, 10[",*,*,,No,No,,,,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,90,Biological child,,,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,Yes,No,No,Yes,Yes,No,No,No,Married,No,No,No,No,Never,0.0,140,Parent,,Professional degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,Yes,No,No,Yes,Yes,No,No,No,Married,No,No,No,No,Never,0.0,142,Parent,,Professional degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Never married,,,,Yes,Never,40400.0,11,Noninstitutionalized quarter,,Master's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,33800.0,88,Reference person,,Master's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,65600.0,100,Husband/wife,,Master's degree,Female
+"[90, 100[",*,*,No,Yes,Yes,Yes,0%,No,,No,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Veteran,16500.0,56,Reference person,,College dropout (>1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,No,No,No,No,No,Divorced,No,No,No,Yes,Never,25000.0,92,Biological child,,High school,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,49900.0,80,Grandchild,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,49000.0,91,Grandchild,,Bachelor's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,58600.0,66,Reference person,,Grade 12 (no diploma),Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,64200.0,77,Husband/wife,,Master's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,Yes,Yes,No,No,No,Never married,,,,No (different house),Never,18000.0,95,Reference person,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Never married,,,,No (different house),Never,14300.0,109,Unmarried partner,,GED,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,0.0,20,Noninstitutionalized quarter,College undergraduate,High school,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Reserves,3000.0,79,Noninstitutionalized quarter,College undergraduate,High school,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,47000.0,81,Reference person,,College dropout (>1 year),Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,45000.0,88,Husband/wife,,College dropout (>1 year),Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),,,99,Biological child,Grade 2,Grade 2,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),,,59,Biological child,Preschool,Preschool,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),,,81,Biological child,,,Male
+"[50, 60[",*,*,No,No,No,No,0%,No,No,Yes,No,No,No,Yes,No,No,No,Divorced,No,No,No,Yes,Never,9700.0,173,Reference person,,College dropout (>1 year),Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,3000.0,184,Biological child,Grade 11,Grade 10,Female
+"[0, 10[",*,*,,No,No,,,,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,271,Grandchild,,,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,11,Institutionalized quarter,Grade 10,Grade 8,Female
+"[90, 100[",*,*,Yes,No,No,Yes,0%,Yes,,No,No,No,Yes,Yes,No,No,No,Never married,,,,Yes,Never,10100.0,17,Institutionalized quarter,,No schooling,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,26000.0,24,Reference person,,High school,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Veteran,59500.0,24,Husband/wife,,Associate's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,38700.0,86,Reference person,,Master's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,5200.0,101,Husband/wife,,Grade 12 (no diploma),Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Divorced,No,No,No,Yes,Never,11300.0,8,Noninstitutionalized quarter,,College dropout (>1 year),Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,,85,Noninstitutionalized quarter,Grade 1,Kindergarten,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,30000.0,68,Reference person,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,120000.0,62,Husband/wife,,Bachelor's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,25300.0,61,Reference person,,Master's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,165000.0,60,Husband/wife,,Master's degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),,0.0,67,Biological child,Grade 10,Grade 9,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),,0.0,50,Biological child,Grade 9,Grade 8,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),,,59,Biological child,Grade 6,Grade 5,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,140100.0,113,Reference person,,Bachelor's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,108,Husband/wife,,Master's degree,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,109,Biological child,Grade 2,Grade 1,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,109,Biological child,Kindergarten,Preschool,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,99,Biological child,Preschool,No schooling,Male
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Veteran,17750.0,144,Reference person,,College dropout (>1 year),Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,90000.0,84,Reference person,,Master's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,23000.0,52,Unmarried partner,,College dropout (>1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,35000.0,37,Reference person,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,Yes,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,75000.0,102,Reference person,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,108000.0,92,Husband/wife,,Master's degree,Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,,,,87,Biological child,,,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Divorced,No,No,No,Yes,Never,60800.0,41,Reference person,,Master's degree,Female
+"[50, 60[",*,*,No,No,Yes,Yes,0%,Yes,,No,No,No,Yes,Yes,No,No,No,Divorced,Yes,No,No,Yes,Never,15200.0,66,Reference person,,Grade 6,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,45000.0,42,Reference person,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,50000.0,65,Housemate or roommate,,Bachelor's degree,Male
+"[50, 60[",*,*,Yes,No,No,Yes,0%,Yes,,No,No,No,Yes,Yes,No,No,No,Never married,,,,Yes,Never,12800.0,11,Noninstitutionalized quarter,,No schooling,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,70800.0,86,Reference person,,Master's degree,Female
+"[80, 90[",*,*,No,No,No,Yes,0%,No,,No,No,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,26000.0,95,Reference person,,High school,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,200000.0,127,Reference person,,Doctorate degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,200000.0,147,Husband/wife,,Doctorate degree,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Reserves,53750.0,55,Reference person,,Master's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,21150.0,60,Husband/wife,,High school,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,1100.0,23,Noninstitutionalized quarter,College undergraduate,College dropout (<1 year),Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,0.0,136,Reference person,,Bachelor's degree,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,184,Biological child,,Preschool,Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,175,Biological child,,,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,54000.0,107,Unmarried partner,,Bachelor's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,24000.0,83,Reference person,,College dropout (>1 year),Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,73000.0,68,Husband/wife,,Associate's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,1000.0,45,Reference person,,College dropout (>1 year),Female
+"[60, 70[",*,*,Yes,Yes,No,Yes,0%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,21600.0,42,Husband/wife,,Associate's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,Yes,No,No,No,No,No,Never married,,,,Yes,Never,2500.0,319,Reference person,College undergraduate,College dropout (>1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,25000.0,358,Roomer or boarder,College undergraduate,College dropout (>1 year),Male
+"[70, 80[",*,*,Yes,No,No,Yes,0%,Yes,,No,No,No,Yes,Yes,No,Yes,No,Never married,,,,Yes,Never,13300.0,90,Institutionalized quarter,,Bachelor's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,44800.0,25,Reference person,,Grade 12 (no diploma),Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,28800.0,22,Husband/wife,,High school,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,24000.0,45,Reference person,Graduate or professional school,Master's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,24400.0,63,Housemate or roommate,Graduate or professional school,Master's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,25000.0,61,Housemate or roommate,,Master's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,40500.0,61,Housemate or roommate,,Master's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,497000.0,59,Reference person,,Bachelor's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,20000.0,60,Husband/wife,,Master's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,75000.0,68,Reference person,,High school,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Reserves,37000.0,67,Husband/wife,,Bachelor's degree,Male
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Widowed,No,No,No,Yes,Never,10200.0,56,Reference person,,GED,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,0.0,59,Reference person,,High school,Female
+"[10, 20[",*,*,Yes,No,No,Yes,10% or 20%,Yes,No,,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,10100.0,83,Biological child,Grade 12,Grade 11,Female
+"[40, 50[",*,*,Yes,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Divorced,No,No,No,Yes,Never,0.0,64,Unmarried partner,,Bachelor's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Widowed,No,No,Yes,Yes,Never,11500.0,100,Reference person,,High school,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,55000.0,87,Reference person,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,44000.0,80,Unmarried partner,,College dropout (>1 year),Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,25000.0,52,Reference person,,College dropout (>1 year),Female
+"[70, 80[",*,*,No,No,No,No,0%,No,,No,No,No,Yes,No,No,Yes,No,Married,No,No,No,Yes,Veteran,22100.0,52,Husband/wife,,High school,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,180000.0,95,Reference person,,Doctorate degree,Female
+"[70, 80[",*,*,No,Yes,Yes,Yes,10% or 20%,Yes,,No,No,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Veteran,28600.0,91,Reference person,,Grade 11,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,No,No,No,No,Never married,,,,Yes,Never,20000.0,44,Institutionalized quarter,,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,20000.0,313,Reference person,College undergraduate,College dropout (>1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,20000.0,554,Housemate or roommate,College undergraduate,High school,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,20000.0,554,Housemate or roommate,College undergraduate,High school,Male
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,Yes,No,No,No,Married,No,No,No,Yes,Veteran,0.0,57,Reference person,,Associate's degree,Male
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,9300.0,67,Husband/wife,,High school,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,No,Yes,No,No,No,Divorced,No,No,No,Yes,Never,0.0,81,Biological child,,Grade 11,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,484000.0,83,Reference person,,Professional degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,65000.0,119,Husband/wife,,Doctorate degree,Male
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,98,Biological child,Grade 2,Grade 2,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,98,Biological child,Preschool,Preschool,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,24000.0,263,Reference person,,College dropout (<1 year),Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,,385,Biological child,Preschool,Preschool,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,No,No,No,No,Divorced,No,No,No,No (different house),Never,54000.0,340,Unmarried partner,,High school,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,32000.0,62,Reference person,,College dropout (<1 year),Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,7000.0,61,Husband/wife,,Associate's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,120000.0,62,Reference person,,High school,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,21000.0,105,Reference person,,High school,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,62000.0,87,Husband/wife,,High school,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,82,Biological child,Grade 6,Grade 5,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,101,Biological child,Grade 4,Grade 3,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,10000.0,62,Reference person,,Associate's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,Yes,,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,10800.0,51,Husband/wife,,High school,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,45000.0,82,Reference person,,Master's degree,Female
+"[10, 20[",*,*,No,No,No,Yes,10% or 20%,Yes,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,0.0,70,Biological child,College undergraduate,High school,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,0.0,71,Biological child,Grade 10,Grade 9,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,22600.0,112,Reference person,,College dropout (>1 year),Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,32000.0,64,Reference person,,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,26100.0,61,Unmarried partner,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,10004.0,150,Reference person,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,20000.0,167,Housemate or roommate,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,25100.0,167,Housemate or roommate,,Bachelor's degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,Yes,No,No,No,No,No,Never married,,,,No (different house),Never,5000.0,28,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,20900.0,75,Reference person,,High school,Female
+"[80, 90[",*,*,No,Yes,Yes,Yes,0%,No,,No,Yes,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,37900.0,107,Parent,,Grade 8,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,85000.0,114,Reference person,,High school,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,24000.0,129,Husband/wife,,High school,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,89000.0,130,Reference person,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,14400.0,188,Housemate or roommate,,Master's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,45000.0,64,Reference person,,No schooling,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,No,No,No,No,Never married,,,,Yes,Never,96900.0,95,Reference person,,Bachelor's degree,Male
+"[50, 60[",*,*,No,Yes,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Veteran,85000.0,95,Reference person,,Bachelor's degree,Male
+"[50, 60[",*,*,No,No,No,No,0%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,20000.0,106,Husband/wife,,GED,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,Yes,No,No,No,Separated,No,No,No,No (different house),Never,9600.0,28,Institutionalized quarter,,Grade 11,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,100000.0,35,Reference person,,College dropout (<1 year),Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,6000.0,32,Husband/wife,,Associate's degree,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,34,Biological child,Grade 9,Grade 8,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,46,Biological child,Grade 7,Grade 6,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,25000.0,133,Reference person,Graduate or professional school,Master's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,0.0,122,Husband/wife,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,No,Yes,No,Yes,No,No,No,Married,No,No,No,Yes,Never,67200.0,77,Reference person,,Associate's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,32000.0,83,Husband/wife,,High school,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,Yes,No,No,No,Never married,,,,Yes,Never,14000.0,69,Biological child,Grade 12,Grade 11,Male
+"[10, 20[",*,*,No,Yes,No,,10% or 20%,No,,,Yes,No,No,Yes,No,No,No,Never married,,,,Yes,,,78,Biological child,Grade 4,Grade 3,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,Yes,No,No,No,Never married,,,,Yes,,,69,Biological child,Preschool,No schooling,Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,Yes,No,No,No,Never married,,,,Yes,,,69,Biological child,,,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,70000.0,96,Reference person,,Master's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,88,Husband/wife,,Associate's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,No,No,No,No,No,No,No,Never married,,,,Yes,Never,2000.0,90,Reference person,,Master's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,No,Never,40000.0,421,Housemate or roommate,,Master's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,123000.0,160,Housemate or roommate,Graduate or professional school,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,40000.0,145,Housemate or roommate,,Master's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,95000.0,152,Reference person,,Bachelor's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,129,Husband/wife,,Bachelor's degree,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,141,Biological child,Kindergarten,Kindergarten,Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,123,Biological child,,No schooling,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,Yes,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,120000.0,35,Reference person,,Master's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,110000.0,33,Husband/wife,,Master's degree,Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,,,,38,Biological child,,,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,0.0,89,Reference person,,High school,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,0.0,45,Husband/wife,,High school,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,0.0,50,Biological child,Grade 11,Grade 11,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,No,No,No,Yes,No,No,No,Never married,,,,Yes,,,65,Biological child,Grade 7,Grade 7,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,250000.0,67,Reference person,,Bachelor's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,600.0,71,Husband/wife,,Master's degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,2000.0,101,Biological child,Grade 11,Grade 10,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,0.0,72,Biological child,Grade 9,Grade 8,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,0.0,72,Biological child,Grade 9,Grade 8,Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,80,Biological child,Preschool,Preschool,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,68000.0,60,Reference person,,College dropout (<1 year),Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,19000.0,62,Husband/wife,,Bachelor's degree,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,63,Biological child,Grade 6,Grade 5,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,64,Biological child,Grade 3,Grade 2,Male
+"[60, 70[",*,*,No,No,No,No,0%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,26500.0,100,Reference person,,Bachelor's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,104500.0,98,Husband/wife,,Master's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,Yes,No,No,No,No,No,Never married,,,,No (different house),Never,10000.0,79,Noninstitutionalized quarter,,College dropout (<1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,1400.0,73,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,55900.0,96,Reference person,,College dropout (<1 year),Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,120000.0,77,Reference person,,Bachelor's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,82,Husband/wife,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No,Never,0.0,69,Biological child,,College dropout (>1 year),Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,0.0,69,Biological child,Grade 10,Grade 9,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,68,Biological child,Grade 7,Grade 6,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,45000.0,47,Reference person,,High school,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Reserves,73000.0,55,Husband/wife,,High school,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,36000.0,219,Reference person,,Associate's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,64,Reference person,,Associate's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,237200.0,58,Husband/wife,,Master's degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,0.0,73,Biological child,Grade 12,Grade 11,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,35000.0,66,Reference person,,Bachelor's degree,Male
+"[60, 70[",*,*,No,No,No,No,0%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,6000.0,67,Husband/wife,,Professional degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,500.0,63,Biological child,,College dropout (>1 year),Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Divorced,Yes,No,No,Yes,Never,35400.0,65,Reference person,,High school,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,74,Biological child,Preschool,Preschool,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,41,Biological child,,,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,39000.0,78,Reference person,,High school,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,Yes,No,Married,No,No,No,Yes,Veteran,23000.0,50,Reference person,,College dropout (<1 year),Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,63500.0,65,Husband/wife,,College dropout (>1 year),Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,39000.0,52,Reference person,,Master's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,No,No,No,No,Never married,,,,No (different house),Never,21000.0,61,Unmarried partner,,Bachelor's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,65000.0,78,Reference person,,Bachelor's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Veteran,145000.0,83,Husband/wife,,Associate's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,71000.0,119,Reference person,,Master's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,110000.0,160,Husband/wife,,Professional degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,55000.0,43,Reference person,Graduate or professional school,Master's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,70000.0,49,Husband/wife,,Bachelor's degree,Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,41,Biological child,Preschool,No schooling,Female
+"[50, 60[",*,*,Yes,Yes,Yes,Yes,0%,Yes,,No,No,No,Yes,Yes,No,No,No,Never married,,,,Yes,Never,8700.0,25,Institutionalized quarter,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,35000.0,32,Reference person,College undergraduate,College dropout (<1 year),Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,Yes,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,2200.0,32,Husband/wife,College undergraduate,Associate's degree,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,35,Biological child,Kindergarten,Kindergarten,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,,,,31,Biological child,,,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Veteran,89000.0,94,Reference person,,Master's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,40000.0,74,Husband/wife,College undergraduate,College dropout (>1 year),Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,4000.0,88,Biological child,College undergraduate,College dropout (>1 year),Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,75,Biological child,Grade 8,Grade 7,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,No,No,No,No,Never married,,,,Yes,Never,24800.0,52,Reference person,,Doctorate degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Divorced,No,No,No,Yes,Veteran,73300.0,57,Reference person,,Bachelor's degree,Male
+"[60, 70[",*,*,No,No,No,No,0%,Yes,,No,No,No,Yes,Yes,No,Yes,No,Widowed,No,No,No,Yes,Veteran,43000.0,24,Reference person,,College dropout (>1 year),Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,Yes,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,70000.0,114,Reference person,,Bachelor's degree,Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,86,Grandchild,,No schooling,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,,,,87,Grandchild,,,Female
+"[60, 70[",*,*,No,No,No,No,0%,No,,No,No,Yes,Yes,No,No,No,No,Divorced,No,No,No,Yes,Never,9600.0,138,Parent-in-law,,Associate's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,Yes,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,163,Other relative,,Bachelor's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,43100.0,55,Reference person,,GED,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,13900.0,47,Husband/wife,,Grade 11,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,106100.0,72,Reference person,,Bachelor's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,100180.0,67,Husband/wife,,Bachelor's degree,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,70,Biological child,Grade 5,Grade 4,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,0.0,63,Noninstitutionalized quarter,College undergraduate,College dropout (<1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,72,Reference person,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,70000.0,64,Husband/wife,,Master's degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,0.0,57,Biological child,Grade 10,Grade 9,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,50000.0,64,Reference person,,GED,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,66,Husband/wife,,Bachelor's degree,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,108,Biological child,Kindergarten,Kindergarten,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,45000.0,60,Reference person,,Bachelor's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,140000.0,66,Husband/wife,,College dropout (<1 year),Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,1700.0,99,Biological child,Grade 12,Grade 11,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,0.0,54,Biological child,Grade 9,Grade 9,Male
+"[80, 90[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,18400.0,101,Parent-in-law,,Grade 5,Male
+"[60, 70[",*,*,Yes,Yes,No,Yes,0%,No,,No,No,No,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,0.0,81,Institutionalized quarter,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Divorced,No,No,No,No (different house),Never,12200.0,89,Reference person,,High school,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,75000.0,190,Reference person,,Associate's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,40000.0,150,Reference person,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,20000.0,148,Biological child,,Associate's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,19000.0,85,Biological child,,College dropout (<1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,43300.0,61,Reference person,,College dropout (<1 year),Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,17200.0,100,Biological child,College undergraduate,College dropout (>1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,1500.0,35,Reference person,,GED,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Veteran,120000.0,37,Husband/wife,,Professional degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,30400.0,119,Reference person,,Professional degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,150000.0,107,Husband/wife,,Bachelor's degree,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,450.0,88,Biological child,Grade 11,Grade 11,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,1000.0,86,Biological child,Grade 11,Grade 11,Male
+"[70, 80[",*,*,No,No,No,No,0%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,17190.0,64,Reference person,,Grade 11,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,7800.0,59,Husband/wife,,High school,Female
+"[30, 40[",*,*,No,No,No,Yes,10% or 20%,Yes,No,No,No,No,Yes,Yes,No,No,No,Never married,,,,Yes,Never,19500.0,62,Biological child,,High school,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Divorced,No,No,No,Yes,Never,200.0,52,Reference person,,Doctorate degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,35000.0,124,Reference person,,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,35000.0,164,Unmarried partner,,Bachelor's degree,Female
+"[80, 90[",*,*,No,Yes,No,Yes,0%,No,,No,Yes,No,Yes,Yes,No,No,No,Widowed,No,No,No,Yes,Never,8140.0,23,Reference person,,High school,Female
+"[60, 70[",*,*,No,Yes,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,25400.0,110,Reference person,,Associate's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,117000.0,109,Husband/wife,,High school,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,60000.0,79,Reference person,,College dropout (>1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,75000.0,72,Husband/wife,,Associate's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,11000.0,51,Biological child,College undergraduate,College dropout (>1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,70200.0,289,Reference person,,Bachelor's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,76000.0,286,Husband/wife,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,No,No,No,No,Never married,,,,Yes,Never,1000.0,355,Other relative,,College dropout (>1 year),Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,0.0,58,Reference person,,High school,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,Yes,No,Yes,No,Married,No,No,No,Yes,Veteran,20000.0,50,Husband/wife,,High school,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,2000.0,5,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Widowed,No,No,No,Yes,Never,53000.0,60,Reference person,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,200.0,106,Biological child,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,Yes,No,No,No,Never married,,,,Yes,Never,8400.0,70,Other relative,,Bachelor's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,50000.0,57,Unmarried partner,,Bachelor's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,49000.0,57,Reference person,,High school,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,52000.0,67,Husband/wife,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,Yes,No,No,No,Never married,,,,Yes,Never,6000.0,64,Adopted child,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,0%,No,,No,Yes,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,110000.0,117,Reference person,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,358000.0,116,Husband/wife,,College dropout (<1 year),Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Divorced,No,No,No,Yes,Never,40000.0,148,Reference person,,College dropout (<1 year),Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,39900.0,67,Reference person,,Bachelor's degree,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Never married,,,,Yes,Never,28300.0,121,Reference person,,High school,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,11700.0,65,Reference person,,College dropout (>1 year),Male
+"[60, 70[",*,*,No,No,No,No,0%,No,,No,Yes,No,Yes,Yes,No,No,No,Divorced,No,No,No,Yes,Never,10000.0,17,Reference person,,Grade 12 (no diploma),Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,110000.0,95,Reference person,,Master's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Divorced,No,No,No,No (different house),Never,14400.0,371,Reference person,,GED,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,Yes,,No,No,No,No,No,No,No,No,Never married,,,,No (different house),Never,9600.0,30,Institutionalized quarter,,Grade 4,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,1800.0,68,Reference person,,GED,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,62000.0,78,Husband/wife,,High school,Male
+"[10, 20[",*,*,No,No,No,Yes,10% or 20%,Yes,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,0.0,86,Biological child,Grade 10,Grade 9,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,84,Biological child,Grade 4,Grade 3,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,57,Biological child,Preschool,No schooling,Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,56,Biological child,Preschool,No schooling,Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,57,Biological child,,,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,22900.0,14,Reference person,,GED,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,30000.0,19,Unmarried partner,,High school,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,85000.0,127,Reference person,,Master's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,20800.0,127,Husband/wife,,Master's degree,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,168,Biological child,Kindergarten,Preschool,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,122,Biological child,,,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,53000.0,50,Reference person,,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,55000.0,73,Housemate or roommate,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,60000.0,65,Housemate or roommate,,Bachelor's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,46600.0,75,Reference person,,High school,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,11800.0,78,Husband/wife,,High school,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,17010.0,60,Reference person,,High school,Female
+"[70, 80[",*,*,No,No,No,Yes,10% or 20%,Yes,,No,No,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,30010.0,40,Husband/wife,,Bachelor's degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,Yes,No,No,No,No,No,Never married,,,,No (different house),Never,1000.0,60,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,3400.0,110,Reference person,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,65900.0,96,Reference person,,Master's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,82000.0,92,Husband/wife,,Bachelor's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,42000.0,18,Reference person,,Associate's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,1500.0,25,Husband/wife,,Associate's degree,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,37,Biological child,Preschool,No schooling,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,37,Biological child,,,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,Yes,No,No,No,No,No,Never married,,,,Yes,Never,6700.0,81,Noninstitutionalized quarter,College undergraduate,High school,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,24800.0,66,Reference person,,Master's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,30000.0,63,Husband/wife,,College dropout (>1 year),Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,47000.0,94,Reference person,,Doctorate degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Veteran,27200.0,60,Reference person,,Associate's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,7201.0,64,Husband/wife,,Associate's degree,Female
+"[80, 90[",*,*,No,No,No,No,0%,No,,No,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,12500.0,84,Other relative,,High school,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,1800.0,54,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,45100.0,123,Reference person,,High school,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,91700.0,170,Sibling,,GED,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,No,No,Yes,No,Widowed,No,No,No,Yes,Veteran,0.0,108,Roomer or boarder,,High school,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,Yes,,No,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,10700.0,46,Reference person,,Bachelor's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Never married,,,,Yes,Never,38000.0,105,Reference person,,GED,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,35000.0,109,Reference person,,Bachelor's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,30000.0,116,Husband/wife,,High school,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,30000.0,128,Biological child,,College dropout (>1 year),Male
+"[40, 50[",*,*,No,No,No,No,0%,No,No,No,No,No,No,No,No,No,No,Divorced,No,No,No,Yes,Never,58000.0,137,Reference person,,Bachelor's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,187001.0,72,Reference person,,Master's degree,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,12000.0,78,Husband/wife,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,Yes,No,,No,No,Yes,Yes,No,No,No,Never married,,,,No (different house),Never,36000.0,17,Noninstitutionalized quarter,,GED,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,27000.0,69,Reference person,,Master's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,No,No,No,No,No,Never married,,,,Yes,Never,24300.0,63,Reference person,,Associate's degree,Male
+"[70, 80[",*,*,Yes,Yes,No,Yes,0%,Yes,,No,No,No,Yes,Yes,No,No,No,Divorced,No,No,No,Yes,Never,14500.0,206,Reference person,,GED,Female
+"[50, 60[",*,*,No,No,No,No,0%,No,,No,No,No,No,Yes,No,No,No,Never married,,,,Yes,Veteran,9600.0,243,Other relative,,College dropout (<1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,43500.0,191,Reference person,,College dropout (>1 year),Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,0.0,207,Husband/wife,,High school,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),,,187,Biological child,Grade 7,Grade 6,Female
+"[0, 10[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),,,185,Biological child,Grade 2,Grade 1,Female
+"[30, 40[",*,*,No,No,No,Yes,0%,Yes,No,No,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,0.0,115,Reference person,,College dropout (>1 year),Female
+"[0, 10[",*,*,,No,No,,,,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,,153,Biological child,Preschool,No schooling,Female
+"[0, 10[",*,*,,No,No,,,,,,No,No,No,Yes,No,No,No,Never married,,,,No (different house),,,109,Biological child,,,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,No,Yes,No,No,No,Never married,,,,No (different house),Never,24000.0,113,Unmarried partner,,GED,Male
+"[30, 40[",*,*,No,Yes,Yes,No,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Divorced,No,No,No,No (different house),Never,4520.0,61,Reference person,,College dropout (>1 year),Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,No (different house),Never,31000.0,66,Roomer or boarder,,GED,Male
+"[50, 60[",*,*,No,No,No,Yes,0%,Yes,,No,No,No,Yes,Yes,No,No,No,Divorced,No,No,No,Yes,Never,11500.0,65,Roomer or boarder,,Grade 3,Male
+"[50, 60[",*,*,Yes,No,No,Yes,10% or 20%,Yes,,No,No,No,No,Yes,No,No,No,Married,No,No,No,Yes,Never,11500.0,66,Roomer or boarder,,Grade 6,Male
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,62090.0,61,Reference person,,Master's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,40000.0,47,Husband/wife,,Master's degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,No,Yes,No,No,No,No,No,Never married,,,,Yes,Never,600.0,60,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[70, 80[",*,*,Yes,No,Yes,Yes,0%,No,,No,No,Yes,Yes,No,No,No,No,Widowed,No,No,No,Yes,Never,30000.0,66,Reference person,,Grade 4,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Divorced,No,No,No,No (different house),Never,100000.0,86,Reference person,,Doctorate degree,Female
+"[60, 70[",*,*,Yes,Yes,No,Yes,0%,Yes,,No,No,No,Yes,No,No,No,No,Widowed,No,No,No,No (different house),Never,18000.0,23,Institutionalized quarter,,High school,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,54000.0,123,Reference person,,High school,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,16000.0,104,Husband/wife,,High school,Female
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,118,Biological child,Grade 7,Grade 6,Male
+"[70, 80[",*,*,No,No,Yes,No,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,7300.0,55,Reference person,,Master's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,No,Yes,Yes,No,No,No,Married,No,No,No,Yes,Never,7400.0,59,Husband/wife,,Bachelor's degree,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,49200.0,111,Reference person,,Doctorate degree,Female
+"[70, 80[",*,*,No,No,No,No,0%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,54400.0,88,Husband/wife,,Doctorate degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,48000.0,115,Reference person,,High school,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,74100.0,97,Husband/wife,,Associate's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,80000.0,58,Reference person,,Bachelor's degree,Female
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,484000.0,52,Husband/wife,,Bachelor's degree,Male
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,0.0,59,Biological child,Grade 11,Grade 10,Male
+"[10, 20[",*,*,No,No,No,,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,54,Biological child,Grade 8,Grade 7,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,94000.0,101,Reference person,,Professional degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,148000.0,94,Husband/wife,,Professional degree,Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,153,Biological child,Preschool,Preschool,Male
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,,,95,Biological child,,,Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,No,No,No,No,No,No,No,Never married,,,,Yes,Never,1000.0,60,Noninstitutionalized quarter,College undergraduate,College dropout (>1 year),Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,No (different house),Never,37000.0,213,Reference person,,Bachelor's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,No,No,No,No,No,No,No,Married,No,Yes,No,Yes,Never,2000.0,194,Reference person,,College dropout (>1 year),Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,No,No,No,Yes,No,No,No,Married,No,Yes,No,Yes,Never,5600.0,113,Husband/wife,,High school,Female
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,730000.0,66,Reference person,,Master's degree,Male
+"[60, 70[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,No,No,No,No,No,Married,No,No,No,Yes,Never,0.0,68,Husband/wife,,Master's degree,Female
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,1620.0,84,Biological child,College undergraduate,Bachelor's degree,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,66000.0,122,Reference person,,College dropout (>1 year),Female
+"[10, 20[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Never married,,,,Yes,Never,550.0,152,Biological child,Grade 11,Grade 10,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,No,No,No,Yes,No,No,No,No,No,Never married,,,,Yes,Never,50000.0,138,Reference person,,Master's degree,Female
+"[50, 60[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,100000.0,122,Reference person,,Bachelor's degree,Male
+"[40, 50[",*,*,No,No,No,No,10% or 20%,No,No,No,Yes,No,No,No,No,No,No,Married,No,No,No,Yes,Never,100000.0,122,Husband/wife,,Master's degree,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,157800.0,109,Reference person,,Bachelor's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,No,Yes,Yes,No,No,No,No,Married,No,No,No,Yes,Never,26500.0,102,Husband/wife,,College dropout (<1 year),Female
+"[80, 90[",*,*,Yes,No,No,Yes,0%,No,,No,No,Yes,Yes,Yes,No,No,No,Widowed,No,No,No,Yes,Never,13700.0,83,Institutionalized quarter,,Bachelor's degree,Female
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,60000.0,70,Reference person,,College dropout (>1 year),Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,Yes,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,72000.0,61,Husband/wife,,College dropout (>1 year),Female
+"[0, 10[",*,*,,No,No,,,,,,Yes,No,No,No,No,No,No,Never married,,,,,,,49,Biological child,,,Male
+"[30, 40[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,57000.0,108,Reference person,Graduate or professional school,Bachelor's degree,Male
+"[20, 30[",*,*,No,No,No,No,10% or 20%,No,No,,Yes,No,No,No,No,No,No,Married,No,No,No,No (different house),Never,42000.0,114,Husband/wife,,Master's degree,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,Yes,Yes,No,Yes,No,No,Widowed,No,No,No,Yes,Never,44600.0,94,Reference person,,Master's degree,Female
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,518000.0,63,Reference person,,Master's degree,Male
+"[70, 80[",*,*,No,No,No,No,10% or 20%,No,,No,Yes,No,Yes,No,No,No,No,Married,No,No,No,Yes,Never,22000.0,59,Husband/wife,,Master's degree,Female
