@@ -1,0 +1,14 @@
+Starting Flash... with k=5 and quasi-identifiers: ['iage', 'ideathday', 'ideathmon', 'ihispanic', 'iinjury', 'irace', 'isex']
+
+Flash result:
+Best generalization found (k=5):
+  [('iage', 5), ('ideathday', 0), ('ideathmon', 0), ('ihispanic', 2), ('iinjury', 2), ('irace', 2), ('isex', 1)]
+  Height: 12
+  Criterion: (12, 0.7142857142857143, 0.6295238095238096)
+
+  Execution time: 14.45 seconds
+
+Generalized data saved to: result/exp_20260106_112215/fars/iage_ideathday_ideathmon_ihispanic_iinjury_irace_isex/k5/iter1/generalized_data.csv
+Metadata saved to: result/exp_20260106_112215/fars/iage_ideathday_ideathmon_ihispanic_iinjury_irace_isex/k5/iter1/metadata.json
+
+Results successfully saved to: /home/tymgt/Projects/Flash/result/exp_20260106_112215/fars/iage_ideathday_ideathmon_ihispanic_iinjury_irace_isex/k5/iter1

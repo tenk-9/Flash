@@ -1,0 +1,14 @@
+Starting Flash... with k=5 and quasi-identifiers: ['sex', 'age', 'race', 'marital-status', 'education', 'native-country', 'workclass', 'salary-class']
+
+Flash result:
+Best generalization found (k=5):
+  [('sex', 0), ('age', 4), ('race', 1), ('marital-status', 2), ('education', 3), ('native-country', 2), ('workclass', 0), ('salary-class', 0)]
+  Height: 12
+  Criterion: (12, 0.625, 0.5700315766550523)
+
+  Execution time: 9.24 seconds
+
+Generalized data saved to: result/exp_20260106_112215/adult/sex_age_race_marital-status_education_native-country_workclass_salary-class/k5/iter1/generalized_data.csv
+Metadata saved to: result/exp_20260106_112215/adult/sex_age_race_marital-status_education_native-country_workclass_salary-class/k5/iter1/metadata.json
+
+Results successfully saved to: /home/tymgt/Projects/Flash/result/exp_20260106_112215/adult/sex_age_race_marital-status_education_native-country_workclass_salary-class/k5/iter1

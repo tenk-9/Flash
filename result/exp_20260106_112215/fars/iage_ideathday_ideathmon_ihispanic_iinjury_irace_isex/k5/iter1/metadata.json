@@ -1,0 +1,49 @@
+{
+  "k": 5,
+  "quasi_identifiers": [
+    "iage",
+    "ideathday",
+    "ideathmon",
+    "ihispanic",
+    "iinjury",
+    "irace",
+    "isex"
+  ],
+  "generalization_levels": {
+    "iage": 5,
+    "ideathday": 0,
+    "ideathmon": 0,
+    "ihispanic": 2,
+    "iinjury": 2,
+    "irace": 2,
+    "isex": 1
+  },
+  "best_node": {
+    "generalization_tuple": [
+      5,
+      0,
+      0,
+      2,
+      2,
+      2,
+      1
+    ],
+    "height": 12,
+    "criterion": {
+      "c1": 12,
+      "c2": 0.7142857142857143,
+      "c3": 0.6295238095238096
+    }
+  },
+  "data_statistics": {
+    "original_records": 100937,
+    "generalized_records": 100937,
+    "min_group_size": 5,
+    "max_group_size": 57752,
+    "mean_group_size": 266.3245382585752,
+    "num_groups": 379
+  },
+  "execution_time": 14.453591694999886,
+  "check_count": 86,
+  "timestamp": "2026-01-06 11:22:34"
+}

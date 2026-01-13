@@ -1,0 +1,49 @@
+{
+  "k": 5,
+  "quasi_identifiers": [
+    "AGE",
+    "GENDER",
+    "INCOME",
+    "MINRAMNT",
+    "NGIFTALL",
+    "STATE",
+    "ZIP"
+  ],
+  "generalization_levels": {
+    "AGE": 2,
+    "GENDER": 1,
+    "INCOME": 1,
+    "MINRAMNT": 4,
+    "NGIFTALL": 4,
+    "STATE": 1,
+    "ZIP": 5
+  },
+  "best_node": {
+    "generalization_tuple": [
+      2,
+      1,
+      1,
+      4,
+      4,
+      1,
+      5
+    ],
+    "height": 18,
+    "criterion": {
+      "c1": 18,
+      "c2": 0.8571428571428571,
+      "c3": 0.9174745925026079
+    }
+  },
+  "data_statistics": {
+    "original_records": 63441,
+    "generalized_records": 63441,
+    "min_group_size": 8,
+    "max_group_size": 8883,
+    "mean_group_size": 3172.05,
+    "num_groups": 20
+  },
+  "execution_time": 8.42842709300021,
+  "check_count": 33,
+  "timestamp": "2026-01-06 11:22:28"
+}

@@ -24,8 +24,8 @@ Dataset: ACS13_ma_15
   QIs: ['AGEP', 'CIT', 'COW', 'DDRS', 'DEAR', 'DEYE', 'DOUT', 'DPHY', 'DREM', 'FER', 'GCL', 'HINS1', 'HINS2', 'HINS3', 'HINS4']
   k: 5
     Iteration: 1/1
-    Process finished for result/exp_20251216_151140/cup/AGE_GENDER_INCOME_MINRAMNT_NGIFTALL_STATE_ZIP/k5/iter1 with return code 0
-    Process finished for result/exp_20251216_151140/adult/sex_age_race_marital-status_education_native-country_workclass_salary-class/k5/iter1 with return code 0
-    Process finished for result/exp_20251216_151140/fars/iage_ideathday_ideathmon_ihispanic_iinjury_irace_isex/k5/iter1 with return code 0
-    Process finished for result/exp_20251216_151140/atus/Age_Birthplace_Citizenship status_Labor force status_Marital status_Race_Region_Sex/k5/iter1 with return code 0
-    Process finished for result/exp_20251216_151140/ihis/AGE_MARSTAT_PERNUM_QUARTER_RACEA_REGION_SEX_YEAR/k5/iter1 with return code 0
+    Process finished for result/exp_20260106_112215/cup/AGE_GENDER_INCOME_MINRAMNT_NGIFTALL_STATE_ZIP/k5/iter1 with return code 0
+    Process finished for result/exp_20260106_112215/adult/sex_age_race_marital-status_education_native-country_workclass_salary-class/k5/iter1 with return code 0
+    Process finished for result/exp_20260106_112215/fars/iage_ideathday_ideathmon_ihispanic_iinjury_irace_isex/k5/iter1 with return code 0
+    Process finished for result/exp_20260106_112215/atus/Age_Birthplace_Citizenship status_Labor force status_Marital status_Race_Region_Sex/k5/iter1 with return code 0
+    Process finished for result/exp_20260106_112215/ihis/AGE_MARSTAT_PERNUM_QUARTER_RACEA_REGION_SEX_YEAR/k5/iter1 with return code 0
